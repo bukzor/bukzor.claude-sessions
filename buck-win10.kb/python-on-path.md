@@ -8,6 +8,10 @@ session:
 ---
 # Which Python answers `python`
 
+The design that came out of this session is in dotfiles, at
+`~/docs/dev/design.kb/python.md` and `python.kb/`. That ledger is the
+authority. This entry is the narrative of how the design was reached.
+
 The user noticed a lot of Pythons on `$PATH` and suspected cruft. Having
 several interpreters turned out to be fine. The real problem is that nobody
 chose who answers the bare names `python` and `python3`, and separately the
