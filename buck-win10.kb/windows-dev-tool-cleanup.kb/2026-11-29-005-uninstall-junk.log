@@ -1,0 +1,68 @@
++ $ : 'Discontinued in 2021; Google Drive replaced it and is installed'
++ $ uninstall 'ARP\Machine\X64\{696895F7-52C7-4C9E-998B-C7E0CC907092}'
++ $ winget.exe uninstall --exact --id 'ARP\Machine\X64\{696895F7-52C7-4C9E-998B-C7E0CC907092}' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Backup and Sync from Google [ARP\Machine\X64\{696895F7-52C7-4C9E-998B-C7E0CC907092}]
+Starting package uninstall...
+Successfully uninstalled
++ $ : 'Windows blocks what it does'
++ $ uninstall 'ARP\Machine\X86\EdgeDeflector'
++ $ winget.exe uninstall --exact --id 'ARP\Machine\X86\EdgeDeflector' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found EdgeDeflector [ARP\Machine\X86\EdgeDeflector]
+Starting package uninstall...
+Successfully uninstalled
++ $ : 'A Windows 11 upgrade checker, installed twice; this PC is past it'
++ $ uninstall Microsoft.WindowsPCHealthCheck --version 4.0.2410.23001
++ $ winget.exe uninstall --exact --id Microsoft.WindowsPCHealthCheck --version 4.0.2410.23001 --accept-source-agreements
+Found Windows PC Health Check [Microsoft.WindowsPCHealthCheck]
+Starting package uninstall...
+Successfully uninstalled
++ $ uninstall Microsoft.WindowsPCHealthCheck --version 3.2.2110.14001
++ $ winget.exe uninstall --exact --id Microsoft.WindowsPCHealthCheck --version 3.2.2110.14001 --accept-source-agreements
+Found Windows PC Health Check [Microsoft.WindowsPCHealthCheck]
+Starting package uninstall...
+Successfully uninstalled
++ $ : 'Retired by Microsoft'
++ $ uninstall 'MSIX\Microsoft.MSPaint_1.0.79.0_x64__8wekyb3d8bbwe'
++ $ winget.exe uninstall --exact --id 'MSIX\Microsoft.MSPaint_1.0.79.0_x64__8wekyb3d8bbwe' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Paint 3D [MSIX\Microsoft.MSPaint_1.0.79.0_x64__8wekyb3d8bbwe]
+Starting package uninstall...
+Successfully uninstalled
++ $ uninstall 'MSIX\Microsoft.People_10.2202.100.0_x64__8wekyb3d8bbwe'
++ $ winget.exe uninstall --exact --id 'MSIX\Microsoft.People_10.2202.100.0_x64__8wekyb3d8bbwe' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Microsoft People [MSIX\Microsoft.People_10.2202.100.0_x64__8wekyb3d8bbwe]
+Starting package uninstall...
+Successfully uninstalled
++ $ : 'Gaming tools. CurseForge is an Overwolf app, so remove it before Overwolf'
++ $ uninstall 'ARP\User\X64\Overwolf_cchhcaiapeikjbdbpfplgmpobbcdkdaphclbmkbj'
++ $ winget.exe uninstall --exact --id 'ARP\User\X64\Overwolf_cchhcaiapeikjbdbpfplgmpobbcdkdaphclbmkbj' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found CurseForge [ARP\User\X64\Overwolf_cchhcaiapeikjbdbpfplgmpobbcdkdaphclbmkbj]
+Starting package uninstall...
+Successfully uninstalled
++ $ uninstall 'ARP\Machine\X86\Overwolf'
++ $ winget.exe uninstall --exact --id 'ARP\Machine\X86\Overwolf' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Overwolf [ARP\Machine\X86\Overwolf]
+Starting package uninstall...
+Successfully uninstalled
++ $ uninstall 'ARP\User\X64\aca90cad-9059-53b1-8dc9-f846273ebdf3'
++ $ winget.exe uninstall --exact --id 'ARP\User\X64\aca90cad-9059-53b1-8dc9-f846273ebdf3' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found U.GG 2.2.18 [ARP\User\X64\aca90cad-9059-53b1-8dc9-f846273ebdf3]
+Starting package uninstall...
+Successfully uninstalled
++ $ uninstall ebkr.r2modman
++ $ winget.exe uninstall --exact --id ebkr.r2modman --accept-source-agreements
+Found r2modman 3.2.21 [ebkr.r2modman]
+Starting package uninstall...
+Successfully uninstalled
++ $ uninstall brianlima.uwphook
++ $ winget.exe uninstall --exact --id brianlima.uwphook --accept-source-agreements
+Found UWPHook [brianlima.uwphook]
+Starting package uninstall...
+Successfully uninstalled
++ $ ((  0 > 0  ))

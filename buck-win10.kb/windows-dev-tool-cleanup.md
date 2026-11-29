@@ -37,6 +37,16 @@ in `windows-dev-tool-cleanup.kb/`.
 
   VS Community, the .NET SDK and both Windows SDKs were gone before their
   lines ran, most likely removed along with Build Tools.
+- Step `005-uninstall-junk.sh`, the non-developer items the user picked
+  from `004`'s list. All 11 are confirmed gone in `006`'s list:
+  - Backup and Sync from Google, EdgeDeflector
+  - Windows PC Health Check (both installs)
+  - Paint 3D, Microsoft People
+  - CurseForge, Overwolf, U.GG, r2modman, UWPHook
+
+  Overwolf's uninstaller finishes in the background: right after the run,
+  `winget list` still showed it and CurseForge, and a few minutes later both
+  were gone.
 
 ## Findings (signed: this session)
 
@@ -86,6 +96,20 @@ in `windows-dev-tool-cleanup.kb/`.
   entries (Python\bin, PyCharm, `C:\tools\neovim`, `.cargo\bin`, Oracle's
   `javapath`), because WSL copies the Windows PATH when it starts. They
   clear on the next `wsl --shutdown` or reboot.
+- [ ] Leftover data from the step-005 gaming tools; the user to decide whether
+  to delete it:
+  - `%APPDATA%\r2modmanPlus-local`, 18 GB, almost all Risk of Rain 2 mods,
+    last modified 2026-11-22. It may be wanted.
+  - `C:\Program Files (x86)\Overwolf`, 248 MB (needs admin)
+  - `%APPDATA%\u.gg`, 1.2 GB, last modified 2026-06
+  - `%LOCALAPPDATA%\Overwolf`, 252 KB, last modified 2022
+- [ ] Remaining candidates from `004`'s list, not yet ruled on:
+  `vs_CoreEditorFonts` (a Visual Studio leftover); the legacy "Windows
+  Subsystem for Linux Update" and "WSLg Preview" packages (do this when WSL
+  can be restarted); PowerShell 7 (nothing in the dotfiles uses `pwsh.exe`).
+  Unused WSL distros belong to `~/.claude/todo.kb/2026-11-24-000-WSL-disk-layout.md`.
+  Never uninstall the "Alpine Linux" app: the live distro's disk image is
+  inside its folder.
 - [ ] Optional: deduplicate the Machine PATH (`C:\WINDOWS\*` appears three
   times). Needs admin and affects every process, which is why the script
   leaves it out.
