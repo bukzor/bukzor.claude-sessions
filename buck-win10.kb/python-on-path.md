@@ -192,7 +192,26 @@ glibc tool chose the package variant.
     resolving. The test with a 3.11 pin and downloads disabled failed fast
     instead of recursing.
   - `~/.local/bin/python{,3}`, left by `--default`, stay. Mason's basedpyright
-    venv runs through `~/.local/bin/python3`. The latest it finds is whatever the host's uv
+    venv runs through `~/.local/bin/python3`.
+  - Superseded again the same day. Resolving per `$PWD` meant that 30 of the
+    34 Python scripts in `~/bin` (`#!/usr/bin/env python[3]`) ran on
+    whatever their caller's directory pinned, for example 3.12 inside
+    deadlock.
+    > [!@bukzor] 2026-11-29: "we want ~/bin to behave 'as if' they
+    > participate in ~/.venv"
+  - Now `~/bin/python` runs
+    `exec uv run --quiet --project ~ --frozen --managed-python python "$@"`.
+    That is `~/.venv`'s interpreter and packages, with `~`'s pins (never the
+    current project's), and the working directory kept. uv creates or
+    re-syncs the venv from `uv.lock` as needed and never rewrites the lock;
+    the test fully uninstalled pyyaml and the next `python` call put it
+    back. About 11 ms per call. `--managed-python` keeps uv off PATH, so it
+    never finds the wrapper again.
+- [!DRAFT] `~/bin/shim/pip` and `pip3` (`python -m pip`) are now broken:
+  uv venvs ship without pip ("No module named pip"). They were nearly
+  useless before, since every Python they could reach was
+  EXTERNALLY-MANAGED. Either delete them, or point them at
+  `uv pip --python ~/.venv`. The latest it finds is whatever the host's uv
   knows, so an old uv gives an old "latest": 0.10.2 knew only 3.15.0a5. It
   adds about 0.03 ms per call.
 - [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
