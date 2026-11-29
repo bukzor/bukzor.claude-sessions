@@ -78,9 +78,24 @@ in `windows-dev-tool-cleanup.kb/`.
 - [ ] Optional: deduplicate the Machine PATH (`C:\WINDOWS\*` appears three
   times). Needs admin and affects every process, which is why the script
   leaves it out.
-- [ ] Delete the Android SDK that the Android Studio uninstall left behind:
-  `%LOCALAPPDATA%\Android\Sdk`, 1.9 GB. This is the user's call, because
-  Fire Toolbox ships its own adb.
+- [x] Android Studio's leftovers are deleted (the user's ruling, 2026-11-29:
+  "too stale to use by now"). That's ~3.3 GB:
+  - `%LOCALAPPDATA%\Android` (the SDK)
+  - `%USERPROFILE%\.gradle`, including its downloaded JDKs
+  - both `Google\AndroidStudio2021.2` folders
+  - the empty `C:\Program Files\Android`
+
+  The one project, `AndroidStudioProjects\MyApplication`, went to
+  `~/trash/2026-11-29-AndroidStudioProjects/` rather than being deleted. It
+  looks like the starter template. Fire Toolbox ships its own adb.
+
+  Two observations, unexplained:
+  - `cmd.exe /c rmdir /s /q "<path>"` failed with "syntax is incorrect",
+    because WSL interop escapes the inner quotes.
+  - `rmdir` on `.gradle` twice died with `UtilAcceptVsock: accept4 failed
+    110` and deleted nothing, while `cmd.exe /c ver` kept working.
+    `powershell -Command 'Remove-Item -Recurse -Force ...'` deleted it on
+    the first try.
 - [x] Did anything rely on the Windows-side Claude Code? No: the reunify todo
   `2026-11-18-011-claude-on-path-ci-and-defects.md` installs the native
   `claude` in WSL's `~/.local/bin`.
