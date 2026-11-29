@@ -4,7 +4,7 @@ session:
   uuid: # chronological; append your uuid when picking this entry up
     - d1bf5615-0a20-407f-af8e-c597c9162d93
   started: 2026-11-29T10:59:45-06:00
-  ended: 2026-11-29T12:32:47-06:00
+  ended: 2026-11-29T13:34:51-06:00
 ---
 # Which Python answers `python`
 
@@ -211,13 +211,14 @@ glibc tool chose the package variant.
     the test fully uninstalled pyyaml and the next `python` call put it
     back. About 11 ms per call. `--managed-python` keeps uv off PATH, so it
     never finds the wrapper again.
-- [!DRAFT] `~/bin/shim/pip` and `pip3` (`python -m pip`) are now broken:
-  uv venvs ship without pip ("No module named pip"). They were nearly
-  useless before, since every Python they could reach was
-  EXTERNALLY-MANAGED. Either delete them, or point them at
-  `uv pip --python ~/.venv`. The latest it finds is whatever the host's uv
-  knows, so an old uv gives an old "latest": 0.10.2 knew only 3.15.0a5. It
-  adds about 0.03 ms per call.
+- [x] `pip` is `uv pip` aimed at `~/.venv` (dotfiles 4107fa7; PIP_SHIM in
+  the ledger). `~/lib/pythonpath` joined the home workspace (895122c;
+  LIB_IN_WORKSPACE).
+- [ ] Open in the ledger: PYTHONPATH_SCOPE, which decides whether the
+  `PYTHONPATH` export can go. It needs a check of repos under `~/repo` and
+  `~/claude` for `bukzor.*` imports, then the owner's ruling.
+- [ ] Delete `~/.local/bin/python{,3}` once mason's basedpyright venv is
+  rebuilt through `~/bin/python`. This is tracked in dotfiles' todo.md.
 - [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
   (the glibc `@pnpm/exe`), and `~/.volta`. The pnpm `claude` and its
   `global/` package are already a todo.md item ("buck-win10: trash the pnpm
