@@ -1,0 +1,62 @@
++ mkdir -p /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/backup
++ backup 'HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\xx{f1455f94-4465-44a9-b556-e5f17ad62c6b}' vulkan-sdk-uninstall-entry
++ reg.exe query 'HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\xx{f1455f94-4465-44a9-b556-e5f17ad62c6b}'
++ tr -d '\r'
+++ wslpath -w /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/backup
++ reg.exe export 'HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\xx{f1455f94-4465-44a9-b556-e5f17ad62c6b}' '\\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-003-cleanup.d\backup\vulkan-sdk-uninstall-entry.reg' /y
+The operation completed successfully.
++ backup 'HKLM\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\XoreaxIncrediBuild' incredibuild-uninstall-entry
++ reg.exe query 'HKLM\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\XoreaxIncrediBuild'
++ tr -d '\r'
+++ wslpath -w /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/backup
++ reg.exe export 'HKLM\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\XoreaxIncrediBuild' '\\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-003-cleanup.d\backup\incredibuild-uninstall-entry.reg' /y
+The operation completed successfully.
++ : 'Vulkan SDK: stale uninstall entry (the SDK files are already gone)'
++ reg.exe query 'HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\xx{f1455f94-4465-44a9-b556-e5f17ad62c6b}'
++ reg.exe delete 'HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\xx{f1455f94-4465-44a9-b556-e5f17ad62c6b}' /f
++ tr -d '\r'
+The operation completed successfully.
++ : 'Vulkan SDK: empty folder; rmdir refuses if anything is in it'
++ [[ -d /mnt/d/lib/VulkanSDK ]]
++ rmdir /mnt/d/lib/VulkanSDK
++ : 'User PATH: drop missing and duplicate entries'
++ /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/user-path.ps1
++ cmd=(powershell.exe "$@")
++ [[ -f /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/user-path.ps1 ]]
++ cmd=(powershell.exe -File "$(wslpath -w "$1")" "${@:2}")
+++ wslpath -w /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/user-path.ps1
++ grep -qiE '^[[:space:]]*#requires[[:space:]].*-RunAsAdministrator' /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/user-path.ps1
++ [[ ! -t 0 ]]
++ [[ -t 1 ]]
++ powershell.exe -File '\\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-003-cleanup.d\user-path.ps1'
++ tr -d '\r'
+old User PATH: %USERPROFILE%\AppData\Local\Python\bin;C:\Users\worki\AppData\Local\UniGetUI\Chocolatey\bin;C:\Users\worki\AppData\Local\Microsoft\WindowsApps;D:\Program Files\Microsoft VS Code\bin;C:\Program Files\JetBrains\PyCharm Community Edition 2023.1.2\bin;C:\Users\worki\.dotnet\tools;C:\tools\neovim\nvim-win64\bin;%USERPROFILE%\AppData\Local\Microsoft\WindowsApps;C:\Users\worki\AppData\Local\Microsoft\WinGet\Links;C:\Users\worki\AppData\Local\PowerToys\DSCModules\;C:\Users\worki\AppData\Local\PowerToys\bin\
+drop (missing): %USERPROFILE%\AppData\Local\Python\bin
+drop (missing): C:\Program Files\JetBrains\PyCharm Community Edition 2023.1.2\bin
+drop (missing): C:\tools\neovim\nvim-win64\bin
+drop (duplicate): %USERPROFILE%\AppData\Local\Microsoft\WindowsApps
+new User PATH: C:\Users\worki\AppData\Local\UniGetUI\Chocolatey\bin;C:\Users\worki\AppData\Local\Microsoft\WindowsApps;D:\Program Files\Microsoft VS Code\bin;C:\Users\worki\.dotnet\tools;C:\Users\worki\AppData\Local\Microsoft\WinGet\Links;C:\Users\worki\AppData\Local\PowerToys\DSCModules\;C:\Users\worki\AppData\Local\PowerToys\bin\
++ : 'Admin steps: one UAC prompt; exits with the number of failed steps'
++ /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/elevated.ps1
++ cmd=(powershell.exe "$@")
++ [[ -f /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/elevated.ps1 ]]
++ cmd=(powershell.exe -File "$(wslpath -w "$1")" "${@:2}")
+++ wslpath -w /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/elevated.ps1
++ grep -qiE '^[[:space:]]*#requires[[:space:]].*-RunAsAdministrator' /home/bukzor/.claude/sessions.kb/buck-win10.kb/windows-dev-tool-cleanup.kb/2026-11-29-003-cleanup.d/elevated.ps1
++ cmd=(sudo.exe "${cmd[@]}")
++ [[ ! -t 0 ]]
++ [[ -t 1 ]]
++ sudo.exe powershell.exe -File '\\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-003-cleanup.d\elevated.ps1'
++ tr -d '\r'
+== Npcap (its uninstaller asks questions; answer them)
+== Windows SDK AddOn
+Failed when searching source; results will not be included: msstore
+Found Windows SDK AddOn [ARP\Machine\X86\{E18618EC-D9DB-4BCE-B382-85ADA2CBB340}]
+Starting package uninstall...
+Successfully uninstalled
+== Visual Studio Installer
+Failed when searching source; results will not be included: msstore
+Found Microsoft Visual Studio Installer [ARP\Machine\X64\{6F320B93-EE3C-4826-85E0-ADF79F8D4C61}]
+Starting package uninstall...
+Successfully uninstalled
+== IncrediBuild orphaned uninstall entry

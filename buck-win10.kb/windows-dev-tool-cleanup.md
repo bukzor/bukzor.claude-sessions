@@ -69,12 +69,23 @@ in `windows-dev-tool-cleanup.kb/`.
 
 ## Open
 
-- [ ] Run `003-cleanup.sh` (one UAC prompt): Npcap's interactive uninstaller,
-  Windows SDK AddOn, VS Installer, the orphaned IncrediBuild and Vulkan
-  entries, the empty Vulkan folder, and the User PATH entries that point to
-  nothing (Python\bin, PyCharm\bin, `C:\tools\neovim\...`, and the duplicate
-  WindowsApps). Write its log to `003-cleanup.log`. It exports the registry
-  keys it deletes to `003-cleanup.d/backup/` first.
+- [x] `003-cleanup.sh` ran 12:06-12:33 CST with no failures. Afterward I
+  confirmed each target is gone:
+  - the Npcap uninstall entry, its driver service and `npcap.sys`
+  - Windows SDK AddOn and VS Installer (`winget list` and their install
+    folder)
+  - the IncrediBuild and Vulkan uninstall entries
+  - `D:\lib\VulkanSDK`
+
+  The User PATH now holds only folders that exist. Npcap's uninstaller left
+  its own log behind in `C:\Program Files\Npcap\`; it is kept as
+  `003-cleanup.d/npcap-uninstall.log` (UTF-16, raw), and the folder was then
+  deleted, elevated. The deleted registry keys are in
+  `003-cleanup.d/backup/`.
+- [ ] Shells already running in WSL still carry the removed Windows PATH
+  entries (Python\bin, PyCharm, `C:\tools\neovim`, `.cargo\bin`, Oracle's
+  `javapath`), because WSL copies the Windows PATH when it starts. They
+  clear on the next `wsl --shutdown` or reboot.
 - [ ] Optional: deduplicate the Machine PATH (`C:\WINDOWS\*` appears three
   times). Needs admin and affects every process, which is why the script
   leaves it out.
