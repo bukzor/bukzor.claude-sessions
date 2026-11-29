@@ -4,7 +4,7 @@ session:
   uuid: # chronological; append your uuid when picking this entry up
     - d1bf5615-0a20-407f-af8e-c597c9162d93
   started: 2026-11-29T10:59:45-06:00
-  ended: null
+  ended: 2026-11-29T12:32:47-06:00
 ---
 # Which Python answers `python`
 
@@ -164,6 +164,18 @@ glibc tool chose the package variant.
 - [ ] Revisiting the ADR is tracked in dotfiles as
   `~/.claude/todo.kb/2026-11-29-000-Revisit-the-ADR-that-settles-on-volta-for-node.md`.
   Until then, delete `~/.volta` here only if you want to. It does nothing.
+
+## Open
+
+- [ ] Every other host, after it pulls dotfiles e2097d5: run
+  `uv python install --default 3.15`, or `python` falls through to whatever
+  is next on PATH. The host's uv has to be new enough to know 3.15 and to
+  read `uv.lock` revision 5. uv 0.13.10 wrote it; 0.10.2 knew only
+  3.15.0a5.
+- [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
+  (the glibc `@pnpm/exe`), and `~/.volta`. The pnpm `claude` and its
+  `global/` package are already a todo.md item ("buck-win10: trash the pnpm
+  `claude`"). Deleting these is the owner's call.
 
 ## Considered, not planned
 
