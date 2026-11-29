@@ -166,7 +166,7 @@ glibc tool chose the package variant.
   > this is feasible, generally. we need somthing 'on the order of' volta
   > that lets us fetch bleeding edge and/or outdated node runtimes."
 - [ ] Revisiting the ADR is tracked in dotfiles as
-  `~/.claude/todo.kb/2026-11-29-000-Revisit-the-ADR-that-settles-on-volta-for-node.md`.
+  `~/.claude/todo.kb/2026-11-29-000-port-node-from-volta-to-mise.md`.
   Until then, delete `~/.volta` here only if you want to. It does nothing.
 
 ## Open
