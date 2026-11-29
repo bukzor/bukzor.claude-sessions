@@ -1,0 +1,21 @@
++ brew unlink python@3.15
+Unlinking /home/linuxbrew/.linuxbrew/Cellar/python@3.15/3.15.2... 
+0 symlinks removed.
++ hash -r
++ : 'expect no /opt/homebrew or linuxbrew entries'
++ which -a python3 pip3
+/home/bukzor/.venv/bin/python3
+/home/bukzor/.local/bin/python3
+/usr/bin/python3
+/home/bukzor/bin/shim/pip3
++ which -a python3.15
+/home/bukzor/.local/bin/python3.15
++ : 'dependents still run'
++ ffmpeg -version
++ sed -n 1p
+ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers
++ /home/bukzor/.vim/data/mason/packages/basedpyright/venv/bin/python -V
+Python 3.15.2
++ basedpyright --version
+basedpyright 1.40.2
+based on pyright 1.1.414

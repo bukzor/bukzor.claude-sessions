@@ -1,0 +1,58 @@
++ $ cd /home/bukzor
++ $ venv=/home/bukzor/.vim/data/mason/packages/basedpyright/venv
++ $ : 'expect ~/.local/bin/python3 first'
++ $ command -v python3
+/home/bukzor/.local/bin/python3
++ $ : 'headless :MasonInstall blocks until the install finishes'
++ $ nvim --headless '+MasonInstall --force basedpyright' +qa
+[nvim-treesitter/install/lua]: Downloading tree-sitter-lua...
+[nvim-treesitter/install/rust]: Downloading tree-sitter-rust...
+[nvim-treesitter/install/python]: Downloading tree-sitter-python...
+[nvim-treesitter/install/terraform]: Downloading tree-sitter-terraform...
+[nvim-treesitter/install/vim]: Downloading tree-sitter-vim...
+[nvim-treesitter/install/query]: Downloading tree-sitter-query...
+[nvim-treesitter/install/bash]: Downloading tree-sitter-bash...
+[nvim-treesitter/install/markdown]: Downloading tree-sitter-markdown...
+[nvim-treesitter/install/markdown_inline]: Downloading tree-sitter-markdown_inline...
+[nvim-treesitter/install/latex]: Downloading tree-sitter-latex...
+[nvim-treesitter/install/hcl]: Downloading tree-sitter-hcl...
+[nvim-treesitter/install/query]: Compiling parser
+[nvim-treesitter/install/vim]: Compiling parser
+[nvim-treesitter/install/query] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/vim] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/markdown]: Compiling parser
+[nvim-treesitter/install/markdown_inline]: Compiling parser
+[nvim-treesitter/install/latex]: Generating parser.c from grammar.json...
+[nvim-treesitter/install/markdown] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/markdown_inline] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/latex] error: Error during "tree-sitter generate": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/lua]: Compiling parser
+[nvim-treesitter/install/rust]: Compiling parser
+[nvim-treesitter/install/python]: Compiling parser
+[nvim-treesitter/install/bash]: Compiling parser
+[nvim-treesitter/install/terraform]: Compiling parser
+[nvim-treesitter/install/lua] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/rust] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/python] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/bash] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/terraform] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+[nvim-treesitter/install/hcl]: Compiling parser
+[nvim-treesitter/install/hcl] error: Error during "tree-sitter build": vim/_core/system:324: ENOENT: no such file or directory (cmd): 'tree-sitter'
+Creating virtual environment…
+Installing pip package basedpyright@1.40.2…
+Collecting basedpyright==1.40.2
+  Using cached basedpyright-1.40.2-py3-none-any.whl.metadata (2.3 kB)
+Collecting nodejs-wheel-binaries>=20.13.1 (from basedpyright==1.40.2)
+  Downloading nodejs_wheel_binaries-24.19.0-py2.py3-none-musllinux_1_2_x86_64.whl.metadata (4.6 kB)
+Using cached basedpyright-1.40.2-py3-none-any.whl (13.7 MB)
+Downloading nodejs_wheel_binaries-24.19.0-py2.py3-none-musllinux_1_2_x86_64.whl (63.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.3/63.3 MB 50.5 MB/s  0:00:01
+Installing collected packages: nodejs-wheel-binaries, basedpyright
+
+Successfully installed basedpyright-1.40.2 nodejs-wheel-binaries-24.19.0
+Downloading LSP configuration schema from "https://raw.githubusercontent.com/DetachHead/basedpyright/v1.40.2/packages/vscode-pyright/package.json"…+ $ : 'expect home = ~/.local/share/uv/python/cpython-3.15...musl'
++ $ grep '^home' /home/bukzor/.vim/data/mason/packages/basedpyright/venv/pyvenv.cfg
+home = /home/bukzor/.local/bin
++ $ basedpyright --version
+basedpyright 1.40.2
+based on pyright 1.1.414

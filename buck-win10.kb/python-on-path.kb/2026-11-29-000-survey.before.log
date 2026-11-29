@@ -1,0 +1,26 @@
+2026-11-29T11:42:28-06:00
+== python
+/home/bukzor/.claude/sessions.kb/.venv/bin/python
+/home/bukzor/bin/python
+/home/bukzor/bin/shim/python
+/usr/bin/python
+Python 3.14.3
+== python3
+/home/bukzor/.claude/sessions.kb/.venv/bin/python3
+/opt/homebrew/bin/python3
+/usr/bin/python3
+Python 3.14.3
+== python3.12
+/home/bukzor/.local/bin/python3.12
+/usr/bin/python3.12
+Python 3.12.12
+== python3.13
+== python3.14
+/home/bukzor/.claude/sessions.kb/.venv/bin/python3.14
+Python 3.14.3
+== python3.15
+/opt/homebrew/bin/python3.15
+Python 3.15.2
+== pip
+/home/bukzor/bin/shim/pip
+/home/bukzor/.claude/sessions.kb/.venv/bin/python: No module named pip

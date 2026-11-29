@@ -1,0 +1,50 @@
++ cd /home/bukzor
++ [[ -d repo/github.com/bukzor/prototype.chatfs ]]
++ gh repo clone bukzor/prototype.chatfs repo/github.com/bukzor/prototype.chatfs
+Cloning into 'repo/github.com/bukzor/prototype.chatfs'...
+[36m$[0m mv .git /home/bukzor/.local/state/git-localhost-store/repos/-home-bukzor-repo-github-com-bukzor-prototype-chatfs
+[36m$[0m ln -s /home/bukzor/.local/state/git-localhost-store/repos/-home-bukzor-repo-github-com-bukzor-prototype-chatfs .git
+git-localhost-store: ✓ Relocated .git -> /home/bukzor/.local/state/git-localhost-store/repos/-home-bukzor-repo-github-com-bukzor-prototype-chatfs
++ sed -i '\|"repo/github.com/bukzor/bukzor.rust-practice/claude-jsonl-display/python",|d' pyproject.toml
++ grep -q claude-jsonl-display pyproject.toml
++ uv sync
+   Updating https://github.com/bukzor/basedpyright-as-pyright (HEAD)
+    Updated https://github.com/bukzor/basedpyright-as-pyright (381697838f2173c066d7c17d2353862ba93a39b5)
+Resolved 31 packages in 2.62s
+   Building urwid-readline==0.15.1
+   Building chatfs-cli @ file:///home/bukzor/repo/github.com/bukzor/prototype.chatfs/packages/chatfs-cli
+Downloading pygments (1.2MiB)
+Downloading jedi (1.5MiB)
+Downloading greenlet (1.6MiB)
+ Downloaded pygments
+ Downloaded greenlet
+ Downloaded jedi
+      Built urwid-readline==0.15.1
+      Built chatfs-cli @ file:///home/bukzor/repo/github.com/bukzor/prototype.chatfs/packages/chatfs-cli
+Prepared 16 packages in 552ms
+Installed 16 packages in 103ms
+ + chatfs-cli==0.1.0 (from file:///home/bukzor/repo/github.com/bukzor/prototype.chatfs/packages/chatfs-cli)
+ + greenlet==3.5.0
+ + jedi==0.19.2
+ + msgpack==1.1.2
+ + packaging==26.0
+ + parso==0.8.6
+ + pudb==2025.1.5
+ + pygments==2.20.0
+ + pynvim==0.6.0
+ + python-typed-json==0.1.0
+ + pyyaml==6.0.3
+ + ruamel-yaml==0.19.1
+ + typing-extensions==4.15.0
+ + urwid==4.0.0
+ + urwid-readline==0.15.1
+ + wcwidth==0.6.0
++ .venv/bin/python -c 'import pynvim, yaml, ruamel.yaml, pudb, chatfs; print("imports ok")'
+imports ok
++ : 'nvim provider: expect "provider ok"'
++ nvim --headless '+python3 print("provider ok")' +qa
+provider ok
+[nvim-treesitter/install/lua]: Downloading tree-sitter-lua...+ git diff --stat -- pyproject.toml uv.lock
+ pyproject.toml | 1 -
+ uv.lock        | 8 +-------
+ 2 files changed, 1 insertion(+), 8 deletions(-)

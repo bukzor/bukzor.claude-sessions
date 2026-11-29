@@ -1,0 +1,179 @@
++ cd /home/bukzor
++ brew install uv
+Checking if we need to fetch /home/linuxbrew/.linuxbrew/Homebrew...
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Fetching /home/linuxbrew/.linuxbrew/Homebrew...
+Updating /home/linuxbrew/.linuxbrew/Homebrew...
+Rebasing (1/1)Successfully rebased and updated refs/heads/main.
+Checking if we need to fetch internal/packages.x86_64_linux.jws.json...
+Updated internal/packages.x86_64_linux.jws.json.
+==> Auto-updated Homebrew!
+==> Updated Homebrew from 5c4bc62c1a to 1e2cb9b860.
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+agrum: C++ Library for Probabilistic Graphical Models
+ku: Keyboard-driven Kubernetes terminal interface
+macpow: Real-time power consumption monitor for Apple Silicon Macs
+verdict: Compute quality functions of 2 and 3-dimensional regions
+
+You have 5 outdated formulae installed.
+
+Warning: Your system glibc  is too old.
+We only support glibc 2.13 or later.
+
+We recommend updating to a newer version via your distribution's
+package manager, upgrading your distribution to the latest version,
+or changing distributions.
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest uv (0.13.10)
+==> Verifying checksum for '8251f0454673f94b057e4fa50f2cf3e315397df3f83509ef5abc7dd0415f3fa4--uv-0.13.10.bottle_manifest.json'
+==> Fetching downloads for: uv
+Warning: Sandbox unavailable: processing downloaded files without sandboxing!
+==> Verifying checksum for '7bb22a8bd9d45efce426c82429f03b8d2075408144a3e43ee7decb2a549f538f--uv--0.13.10.x86_64_linux.bottle.tar.gz'
+==> Verifying checksum for '7bb22a8bd9d45efce426c82429f03b8d2075408144a3e43ee7decb2a549f538f--uv--0.13.10.x86_64_linux.bottle.tar.gz'
+✔︎ Bottle uv (0.13.10)
+==> Pouring uv--0.13.10.x86_64_linux.bottle.tar.gz
+ln -s ../../Cellar/uv/0.13.10/etc/bash_completion.d/uv uv
+ln -s ../../Cellar/uv/0.13.10/etc/bash_completion.d/uvx uvx
+ln -s ../Cellar/uv/0.13.10/bin/uv uv
+ln -s ../Cellar/uv/0.13.10/bin/uvx uvx
+ln -s ../../../Cellar/uv/0.13.10/share/fish/vendor_completions.d/uv.fish uv.fish
+ln -s ../../../Cellar/uv/0.13.10/share/fish/vendor_completions.d/uvx.fish uvx.fish
+ln -s ../../../Cellar/uv/0.13.10/share/zsh/site-functions/_uv _uv
+ln -s ../../../Cellar/uv/0.13.10/share/zsh/site-functions/_uvx _uvx
+Warning: "/home/linuxbrew/.linuxbrew/bin" is not in your PATH.
+You can amend this by altering your ~/.zshrc file.
+==> Verifying checksum for '8251f0454673f94b057e4fa50f2cf3e315397df3f83509ef5abc7dd0415f3fa4--uv-0.13.10.bottle_manifest.json'
+
+This is an Unsupported configuration:
+  https://docs.brew.sh/Support-Tiers#unsupported
+Do not file issues for this configuration.
+==> Summary
+🍺  /home/linuxbrew/.linuxbrew/Cellar/uv/0.13.10: 17 files, 47.1MB
+==> Caveats
+zsh completions have been installed to:
+  /home/linuxbrew/.linuxbrew/share/zsh/site-functions
+processing Homebrew gnubin hook...PKG: /home/linuxbrew/.linuxbrew/Cellar/alsa-lib/1.2.16.1_1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/binutils/2.47
+PKG: /home/linuxbrew/.linuxbrew/Cellar/bzip2/1.0.8
+PKG: /home/linuxbrew/.linuxbrew/Cellar/ca-certificates/2026-11-05
+PKG: /home/linuxbrew/.linuxbrew/Cellar/dav1d/1.5.5
+PKG: /home/linuxbrew/.linuxbrew/Cellar/dbus/1.16.4
+PKG: /home/linuxbrew/.linuxbrew/Cellar/expat/2.11.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/ffmpeg/9.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/flac/1.5.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/gcc/16.2.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/ggml/1.0.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/glib/2.90.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/glibc/2.39_2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/gmp/6.3.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/isl/0.28
+PKG: /home/linuxbrew/.linuxbrew/Cellar/lame/4.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libcap/2.78
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libedit/20260512-3.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libffi/3.8.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libmpc/1.4.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libogg/1.3.6
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libsndfile/1.2.2_1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libsoxr/0.1.3
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libtool/2.6.2
+  SRC: ../../../../home/linuxbrew/.linuxbrew/Cellar/libtool/2.6.2/bin/libtool
+  DST: /opt/homebrew/libexec/gnubin/libtool
+  SRC: ../../../../home/linuxbrew/.linuxbrew/Cellar/libtool/2.6.2/bin/libtoolize
+  DST: /opt/homebrew/libexec/gnubin/libtoolize
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libuv/1.53.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libvmaf/3.2.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libvorbis/1.3.7
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libvpx/1.17.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libx11/1.8.14
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxau/1.0.12
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxcb/1.17.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxcrypt/4.5.2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxcursor/1.2.3
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxdmcp/1.1.5
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxext/1.3.7
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxfixes/6.0.2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxi/1.8.4
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxml2/2.15.4
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxrandr/1.5.5
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxrender/0.9.13
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxscrnsaver/1.2.5
+PKG: /home/linuxbrew/.linuxbrew/Cellar/libxv/1.0.13
+PKG: /home/linuxbrew/.linuxbrew/Cellar/linux-headers@6.8/6.8.12_1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/llama.cpp/1.0.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/lpeg/1.1.0_2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/luajit/2.1.1795119671
+PKG: /home/linuxbrew/.linuxbrew/Cellar/luv/1.53.0-1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/lz4/1.11.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/m4/1.4.21
+PKG: /home/linuxbrew/.linuxbrew/Cellar/mpdecimal/4.0.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/mpfr/4.2.2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/mpg123/1.33.7
+PKG: /home/linuxbrew/.linuxbrew/Cellar/ncurses/6.6
+PKG: /home/linuxbrew/.linuxbrew/Cellar/neovim/0.12.6
+PKG: /home/linuxbrew/.linuxbrew/Cellar/openblas/0.3.34
+PKG: /home/linuxbrew/.linuxbrew/Cellar/openssl@4/4.1.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/opus/1.6.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/orc/0.4.44
+PKG: /home/linuxbrew/.linuxbrew/Cellar/parallel/20261022
+PKG: /home/linuxbrew/.linuxbrew/Cellar/pcre2/10.49
+PKG: /home/linuxbrew/.linuxbrew/Cellar/pulseaudio/17.0_1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/python@3.15/3.15.2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/readline/8.3.6
+PKG: /home/linuxbrew/.linuxbrew/Cellar/sdl2-compat/2.32.74
+PKG: /home/linuxbrew/.linuxbrew/Cellar/sdl3/3.4.20
+PKG: /home/linuxbrew/.linuxbrew/Cellar/speexdsp/1.2.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/spirv-headers/1.4.363.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/sqlite/3.54.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/svt-av1/4.3.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/tree-sitter/0.27.2
+PKG: /home/linuxbrew/.linuxbrew/Cellar/unibilium/2.1.4
+PKG: /home/linuxbrew/.linuxbrew/Cellar/utf8proc/2.12.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/util-linux/2.42.4
+PKG: /home/linuxbrew/.linuxbrew/Cellar/uv/0.13.10
+PKG: /home/linuxbrew/.linuxbrew/Cellar/vulkan-headers/1.4.363.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/vulkan-loader/1.4.363.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/wayland/1.26.0
+PKG: /home/linuxbrew/.linuxbrew/Cellar/whisper.cpp/1.9.6
+PKG: /home/linuxbrew/.linuxbrew/Cellar/x264/r3222
+PKG: /home/linuxbrew/.linuxbrew/Cellar/x265/4.3
+PKG: /home/linuxbrew/.linuxbrew/Cellar/xorgproto/2026.1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/xz/5.8.4
+PKG: /home/linuxbrew/.linuxbrew/Cellar/zlib-ng-compat/2.3.3_1
+PKG: /home/linuxbrew/.linuxbrew/Cellar/zstd/1.6.0
+DONE
++ hash -r
++ : 'expect brew uv first, 0.13.x'
++ which -a uv
+/opt/homebrew/bin/uv
+/usr/bin/uv
++ uv --version
+uv 0.13.10 (Homebrew 2026-11-24 x86_64-unknown-linux-gnu)
++ uv python list --only-downloads 3.15
+cpython-3.15.2-linux-x86_64-musl    <download available>
++ rm -- bin/python bin/shim/python
++ uv python install --default 3.15
+warning: The `--default` option is experimental and may change without warning. Pass `--preview-features python-install-default` to disable this warning
+Downloading cpython-3.15.2-linux-x86_64-musl (download) (28.7MiB)
+ Downloaded cpython-3.15.2-linux-x86_64-musl (download)
+Installed Python 3.15.2 in 1.13s
+ + cpython-3.15.2-linux-x86_64-musl (python, python3, python3.15)
++ hash -r
++ : 'expect ~/.local/bin first for both, 3.15.x'
++ which -a python python3
+/home/bukzor/.claude/sessions.kb/.venv/bin/python
+/home/bukzor/.local/bin/python
+/usr/bin/python
+/home/bukzor/.claude/sessions.kb/.venv/bin/python3
+/home/bukzor/.local/bin/python3
+/opt/homebrew/bin/python3
+/usr/bin/python3
++ python -V
+Python 3.14.3
++ python3 -V
+Python 3.14.3
++ pip --version
+/home/bukzor/.claude/sessions.kb/.venv/bin/python: No module named pip

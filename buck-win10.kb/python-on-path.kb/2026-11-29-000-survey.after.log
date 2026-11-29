@@ -1,0 +1,54 @@
+2026-11-29T12:08:21-06:00
+== python
+/home/bukzor/.local/bin/python
+/home/bukzor/.venv/bin/python
+/usr/bin/python
+Python 3.15.2
+== python3
+/home/bukzor/.local/bin/python3
+/home/bukzor/.venv/bin/python3
+/usr/bin/python3
+Python 3.15.2
+== python3.12
+/home/bukzor/.local/bin/python3.12
+/usr/bin/python3.12
+Python 3.12.12
+== python3.13
+/home/bukzor/.venv/bin/python3.13
+Python 3.13.12
+== python3.14
+== python3.15
+/home/bukzor/.local/bin/python3.15
+Python 3.15.2
+== pip
+/home/bukzor/bin/shim/pip
+pip 26.3 from /home/bukzor/.local/share/uv/python/cpython-3.15.2-linux-x86_64-musl/lib/python3.15/site-packages/pip (python 3.15)
+== pip3
+/home/bukzor/bin/shim/pip3
+pip 26.3 from /home/bukzor/.local/share/uv/python/cpython-3.15.2-linux-x86_64-musl/lib/python3.15/site-packages/pip (python 3.15)
+== venvs (base interpreter)
+find: ‘/home/bukzor/repo/AlpineWSL/src_x64/rootfs/root’: Permission denied
+find: ‘/home/bukzor/.config/runit/buck-win10/sshd/supervise’: Permission denied
+find: ‘/home/bukzor/.config/runit/buck-win10/dwm-daily-restart/supervise’: Permission denied
+find: ‘/home/bukzor/.config/runit/buck-win10/tailscaled/supervise’: Permission denied
+find: ‘/home/bukzor/.config/runit/buck-win10/windows-appdata/supervise’: Permission denied
+find: ‘/home/bukzor/.local/share/bukzor.deadlock-data/etc/service/deadlock-builds/supervise’: Permission denied
+/home/bukzor/.claude/sessions.kb/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.14-linux-x86_64-musl/bin
+/home/bukzor/.claude/skills/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.14-linux-x86_64-musl/bin
+/home/bukzor/.local/share/bukzor.deadlock-data/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.12-linux-x86_64-musl/bin
+/home/bukzor/.local/share/uv/tools/bukzor-tools/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.14-linux-x86_64-musl/bin
+/home/bukzor/.local/share/uv/tools/git-filter-repo/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.12-linux-x86_64-musl/bin
+/home/bukzor/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.13-linux-x86_64-musl/bin
+/home/bukzor/.vim/data/mason/packages/basedpyright/venv/pyvenv.cfg:home = /home/bukzor/.local/bin
+/home/bukzor/claude/deadlock/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.12-linux-x86_64-musl/bin
+/home/bukzor/claude/deadlock/apps/vis/server/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.14-linux-x86_64-musl/bin
+/home/bukzor/claude/deadlock/data/tools/boon.d/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.12-linux-x86_64-musl/bin
+/home/bukzor/claude/mitmproxy/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.13-linux-x86_64-musl/bin
+/home/bukzor/claude/windows-forensics/.venv/pyvenv.cfg:home = /usr/bin
+/home/bukzor/repo/github.com/bukzor/bukzor-agent-skills/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.13-linux-x86_64-musl/bin
+/home/bukzor/repo/github.com/bukzor/bukzor-agent-skills/llm-claims-kb/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.14-linux-x86_64-musl/bin
+/home/bukzor/repo/github.com/bukzor/bukzor-agent-skills/llm-kb/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.14-linux-x86_64-musl/bin
+/home/bukzor/repo/github.com/bukzor/bukzor-tools/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.13-linux-x86_64-musl/bin
+/home/bukzor/repo/github.com/bukzor/bukzor.deadlock-data/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.12-linux-x86_64-musl/bin
+/home/bukzor/repo/github.com/bukzor/prototype.deadlock-sim/.venv/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.13.12-linux-x86_64-musl/bin
+/home/bukzor/tmp/boot=1795886891/2026-11-29/claude-1000/-home-bukzor/d1bf5615-0a20-407f-af8e-c597c9162d93/scratchpad/bp/pyvenv.cfg:home = /home/bukzor/.local/share/uv/python/cpython-3.15-linux-x86_64-musl/bin
