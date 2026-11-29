@@ -78,5 +78,27 @@ in `windows-dev-tool-cleanup.kb/`.
 - [ ] Optional: deduplicate the Machine PATH (`C:\WINDOWS\*` appears three
   times). Needs admin and affects every process, which is why the script
   leaves it out.
-- [ ] Check whether anything relied on the Windows-side Claude Code. The
-  reunify todo `2026-11-18-011-claude-on-path-ci-and-defects.md` mentions it.
+- [ ] Delete the Android SDK that the Android Studio uninstall left behind:
+  `%LOCALAPPDATA%\Android\Sdk`, 1.9 GB. This is the user's call, because
+  Fire Toolbox ships its own adb.
+- [x] Did anything rely on the Windows-side Claude Code? No: the reunify todo
+  `2026-11-18-011-claude-on-path-ci-and-defects.md` installs the native
+  `claude` in WSL's `~/.local/bin`.
+
+The `windows-forensics` follow-ups from this session are in that repo's
+`.claude/todo.md`: uncommitted doc corrections, a broken `kb-check.sh`, a
+papercuts schema that fails validation, and the `run-elevated.sh`
+simplification.
+
+## Overlap with other entries
+
+- `python-on-path.md` (live in parallel, 2026-11-29) covers which WSL-side
+  Python answers `python`. This entry removed only Windows-side Pythons:
+  Python Install Manager's pythoncore-3.14, and its `AppData\Local\Python\bin`
+  entry on the Windows PATH. The two don't conflict. Both hosts' uv happen to
+  be 0.13.10 (Homebrew's in WSL, winget's on Windows).
+- `reunify-dotfiles-lineages.md`: `C:\Users\worki` is a dotfiles checkout.
+  With Git for Windows uninstalled, WSL git through `/mnt/c` keeps it pulled,
+  which is how `011` pulled it. What's lost is the `git.exe status` check of
+  how NTFS sees that checkout (the `docs/ideas/never?` problem). Reinstall
+  `Git.Git` if that check is needed again.
