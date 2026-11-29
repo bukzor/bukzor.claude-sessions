@@ -1,0 +1,17 @@
++ $ winget.exe install --exact --id ebkr.r2modman --accept-source-agreements --accept-package-agreements
+Found r2modman [ebkr.r2modman] Version 3.2.21
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.21/r2modman-Setup-3.2.21.exe
+Successfully verified installer hash
+Starting package install...
+Successfully installed
++ $ powershell -Command 'Remove-Item -LiteralPath "$env:APPDATA\u.gg" -Recurse -Force; "u.gg exists after: " + (Test-Path -LiteralPath "$env:APPDATA\u.gg")'
++ $ cmd=(powershell.exe "$@")
++ $ [[ -f -Command ]]
++ $ [[ ! -t 0 ]]
++ $ exec
++ $ [[ -t 1 ]]
++ $ powershell.exe -Command 'Remove-Item -LiteralPath "$env:APPDATA\u.gg" -Recurse -Force; "u.gg exists after: " + (Test-Path -LiteralPath "$env:APPDATA\u.gg")'
++ $ tr -d '\r'
+u.gg exists after: False

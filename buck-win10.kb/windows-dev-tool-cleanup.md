@@ -96,13 +96,22 @@ in `windows-dev-tool-cleanup.kb/`.
   entries (Python\bin, PyCharm, `C:\tools\neovim`, `.cargo\bin`, Oracle's
   `javapath`), because WSL copies the Windows PATH when it starts. They
   clear on the next `wsl --shutdown` or reboot.
-- [ ] Leftover data from the step-005 gaming tools; the user to decide whether
-  to delete it:
-  - `%APPDATA%\r2modmanPlus-local`, 18 GB, almost all Risk of Rain 2 mods,
-    last modified 2026-11-22. It may be wanted.
+- [x] Step `007-restore-r2modman-clean-ugg.sh`: r2modman reinstalled with
+  `winget install ebkr.r2modman`. The user's son's friends may use it, and
+  its profiles (`%APPDATA%\r2modmanPlus-local`, 18 GB, almost all Risk of
+  Rain 2, last modified 2026-11-22) were never touched. `%APPDATA%\u.gg`
+  (1.2 GB) deleted.
+- [ ] Overwolf/CurseForge leftovers, awaiting the user's ruling. The evidence
+  says they've been unused since 2022: the Minecraft instances in
+  `%USERPROFILE%\curseforge` (691 MB) were last modified 2022-05-15, and
+  `%LOCALAPPDATA%\Overwolf` 2022-05-22. Overwolf's own files changed only
+  through auto-update.
   - `C:\Program Files (x86)\Overwolf`, 248 MB (needs admin)
-  - `%APPDATA%\u.gg`, 1.2 GB, last modified 2026-06
-  - `%LOCALAPPDATA%\Overwolf`, 252 KB, last modified 2022
+  - `%LOCALAPPDATA%\Overwolf`, 252 KB
+  - `%USERPROFILE%\curseforge`, 691 MB of Minecraft instances
+
+  If CurseForge is ever wanted again, `winget install Overwolf.CurseForge`
+  is the standalone app: no Overwolf platform needed.
 - [ ] Remaining candidates from `004`'s list, not yet ruled on:
   `vs_CoreEditorFonts` (a Visual Studio leftover); the legacy "Windows
   Subsystem for Linux Update" and "WSLg Preview" packages (do this when WSL
