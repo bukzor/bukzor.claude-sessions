@@ -65,8 +65,8 @@ in `windows-dev-tool-cleanup.kb/`.
   Windows SDK AddOn, VS Installer, the orphaned IncrediBuild and Vulkan
   entries, the empty Vulkan folder, and the User PATH entries that point to
   nothing (Python\bin, PyCharm\bin, `C:\tools\neovim\...`, and the duplicate
-  WindowsApps). Then file its log as `003-cleanup.log`. Until it's filed, the
-  script sits in `~/trash/` because it was open in vim.
+  WindowsApps). Write its log to `003-cleanup.log`; the elevated half's
+  transcript lands in `003-cleanup.d/elevated.log`.
 - [ ] Optional: deduplicate the Machine PATH (`C:\WINDOWS\*` appears three
   times). Needs admin and affects every process, which is why the script
   leaves it out.
