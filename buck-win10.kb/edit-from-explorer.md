@@ -16,8 +16,8 @@ Also the first live piece of intent.d, which now lives at `~/.config/intent.d/`.
 - `~/.config/intent.d/edit-from-explorer/windows.reg` -- the leg; its header
   explains the three reaches (`*` / offer / default) and the UserChoice
   deletion. Shape and live legs: `~/.config/intent.d/CLAUDE.md`.
-- `~/bin/wsl-only/windows-reg-apply` -- imports every `windows.reg`, then
-  sends SHCNE_ASSOCCHANGED.
+- `~/bin/intent.d-apply` -- imports every `windows.reg`, elevated, then
+  sends SHCNE_ASSOCCHANGED (via `windows-reg-apply` and its `.ps1`).
 - `~/lib/wsl-only/edit-windows-path` (registry-invoked),
   `~/lib/wsl-only/open-with-handlers.ps1` (probe of "Open with").
 - Trigger: `~/.claude/must-read.kb/before/writing-to-the-Windows-registry.md`.
