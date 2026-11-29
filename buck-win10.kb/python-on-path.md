@@ -167,11 +167,15 @@ glibc tool chose the package variant.
 
 ## Open
 
-- [ ] Every other host, after it pulls dotfiles e2097d5: run
-  `uv python install --default 3.15`, or `python` falls through to whatever
-  is next on PATH. The host's uv has to be new enough to know 3.15 and to
-  read `uv.lock` revision 5. uv 0.13.10 wrote it; 0.10.2 knew only
-  3.15.0a5.
+- [x] Other hosts no longer need a manual `uv python install --default`.
+  `~/bin/python`, with `python3` as a symlink to it, replaced the deleted
+  wrappers on 2026-11-29 and does it lazily, in the same spirit as
+  `~/bin/brew`. If uv's default link in `~/.local/bin` is missing or
+  dangling, it installs uv's latest CPython (running uv from `/`, so no
+  `.python-version` interferes), runs `brew install uv` first if there is no
+  uv, and then hands off. The latest it finds is whatever the host's uv
+  knows, so an old uv gives an old "latest": 0.10.2 knew only 3.15.0a5. It
+  adds about 0.03 ms per call.
 - [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
   (the glibc `@pnpm/exe`), and `~/.volta`. The pnpm `claude` and its
   `global/` package are already a todo.md item ("buck-win10: trash the pnpm
