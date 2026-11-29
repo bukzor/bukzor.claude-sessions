@@ -1,0 +1,51 @@
+Remove-Item : Cannot remove item C:\Program Files (x86)\Overwolf\0.314.1.1\ow-graphics-vulkan.dll: Access to the path 
+'ow-graphics-vulkan.dll' is denied.
+At \\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-008-dele
+te-overwolf-leftovers.ps1:12 char:5
++     Remove-Item -LiteralPath $dir -Recurse -Force
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (ow-graphics-vulkan.dll:FileInfo) [Remove-Item], UnauthorizedAccessExc 
+   eption
+    + FullyQualifiedErrorId : RemoveFileSystemItemUnAuthorizedAccess,Microsoft.PowerShell.Commands.RemoveItemCommand
+curseforge exists after: False
+== processes running from a Steam library or a game folder
+
+Remove-Item : Cannot remove item C:\Program Files (x86)\Overwolf\0.317.0.19\chrome_elf.dll: Access to the path 
+'chrome_elf.dll' is denied.
+At \\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-008-dele
+te-overwolf-leftovers.ps1:12 char:5
++     Remove-Item -LiteralPath $dir -Recurse -Force
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (chrome_elf.dll:FileInfo) [Remove-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : RemoveFileSystemItemUnAuthorizedAccess,Microsoft.PowerShell.Commands.RemoveItemCommand
+
+
+Id              : 22196
+StartTime       : 11/29/2026 12:48:27 PM
+MainWindowTitle : 
+Path            : 
+
+
+
+
+Stop-Process : Cannot stop process "OverwolfBrowser (22196)" because of the following error: Access is denied
+At line:1 char:139
++ ... -String -Width 200; Stop-Process -Name OverwolfBrowser -Force; Start- ...
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.Diagnost...verwolfBrowser):Process) [Stop-Process], ProcessCommandEx 
+   ception
+    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand
+ 
+still running: True
+OverwolfBrowser still running: False
+Remove-Item : Cannot remove item C:\Program Files (x86)\Overwolf\0.317.0.19\chrome_elf.dll: Access to the path 
+'chrome_elf.dll' is denied.
+At \\wsl.localhost\Alpine\home\bukzor\.claude\sessions.kb\buck-win10.kb\windows-dev-tool-cleanup.kb\2026-11-29-008-dele
+te-overwolf-leftovers.ps1:12 char:5
++     Remove-Item -LiteralPath $dir -Recurse -Force
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (chrome_elf.dll:FileInfo) [Remove-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : RemoveFileSystemItemUnAuthorizedAccess,Microsoft.PowerShell.Commands.RemoveItemCommand
+already gone: C:\Program Files (x86)\Overwolf
+already gone: C:\Users\worki\AppData\Local\Overwolf
+already gone: C:\Users\worki\curseforge

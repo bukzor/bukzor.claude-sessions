@@ -101,17 +101,23 @@ in `windows-dev-tool-cleanup.kb/`.
   its profiles (`%APPDATA%\r2modmanPlus-local`, 18 GB, almost all Risk of
   Rain 2, last modified 2026-11-22) were never touched. `%APPDATA%\u.gg`
   (1.2 GB) deleted.
-- [ ] Overwolf/CurseForge leftovers, awaiting the user's ruling. The evidence
-  says they've been unused since 2022: the Minecraft instances in
-  `%USERPROFILE%\curseforge` (691 MB) were last modified 2022-05-15, and
-  `%LOCALAPPDATA%\Overwolf` 2022-05-22. Overwolf's own files changed only
-  through auto-update.
-  - `C:\Program Files (x86)\Overwolf`, 248 MB (needs admin)
-  - `%LOCALAPPDATA%\Overwolf`, 252 KB
-  - `%USERPROFILE%\curseforge`, 691 MB of Minecraft instances
+- [x] Step `008-delete-overwolf-leftovers.ps1` (the user agreed; unused since
+  2022). All three folders are confirmed gone:
+  - `C:\Program Files (x86)\Overwolf`, 248 MB
+  - `%LOCALAPPDATA%\Overwolf`
+  - `%USERPROFILE%\curseforge`, 691 MB of Minecraft instances last modified
+    2022-05-15
 
-  If CurseForge is ever wanted again, `winget install Overwolf.CurseForge`
-  is the standalone app: no Overwolf platform needed.
+  It took three tries, all in the log. First, Steam's `steamwebhelper` still
+  had Overwolf's overlay DLLs (`ow-graphics-vulkan.dll`, `ow-graphics-hook64.dll`)
+  loaded, injected before the uninstall; the user quit Steam. Second, the
+  uninstaller's own `OverwolfBrowser.exe` and `OWUninstallMenu.exe`, started
+  at 12:48 during step 005, were still running elevated and holding
+  `chrome_elf.dll`. Stopping them, elevated, let the uninstaller finish its
+  own cleanup: the final rerun found all three folders already gone. No
+  Vulkan implicit-layer registration had survived. If CurseForge is ever
+  wanted again, `winget install Overwolf.CurseForge` is the standalone app,
+  with no Overwolf platform needed.
 - [ ] Remaining candidates from `004`'s list, not yet ruled on:
   `vs_CoreEditorFonts` (a Visual Studio leftover); the legacy "Windows
   Subsystem for Linux Update" and "WSLg Preview" packages (do this when WSL
