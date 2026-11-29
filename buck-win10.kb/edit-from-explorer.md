@@ -37,13 +37,16 @@ Also the first live piece of intent.d, which now lives at `~/.config/intent.d/`.
 - Machine: Windows 11 Home build 26300; UCPD running (guards .pdf/http/https
   only).
 
-## Judgment calls awaiting the user's ruling
+## Agent-standing
 
-- [ ] `[!DRAFT]`s: `~/.config/intent.d/CLAUDE.md`,
-      `~/.claude/must-read.kb/before/writing-to-the-Windows-registry.md`
-- [ ] Extension tiers in `windows.reg` (which are default vs offer-only) --
-      agent-chosen from the dotfiles present in `C:\Users\worki`
-- [ ] Names: `edit-from-explorer`, `edit-windows-path`, `windows-reg-apply`,
-      `lib/wsl-only/`
-- [ ] Design ledger open questions raised: `ROOT_HOME`, `MISSION_SCOPE`
-      (`grep -rlE '^standing: open' ~/docs/dev/design.kb/`)
+> [!DRAFT] agent-chosen, 2026-11-29, vetoable -- they stand unless vetoed.
+
+- `~/.config/intent.d/CLAUDE.md` and
+  `~/.claude/must-read.kb/before/writing-to-the-Windows-registry.md`.
+- Extension tiers in `windows.reg` (default vs offer-only), picked from the
+  dotfiles present in `C:\Users\worki`.
+- Names `edit-from-explorer`, `edit-windows-path`, `windows-reg-apply`, and
+  `wsl-only` under the user's `lib/`.
+
+Design questions this session opened live in the ledger as `standing: open`
+(ROOT_HOME, MISSION_SCOPE): `grep -rlE '^standing: open' ~/docs/dev/design.kb/`.
