@@ -55,9 +55,17 @@ in `windows-dev-tool-cleanup.kb/`.
   that no longer exists, so winget reports `0x800401f5 Application not found`.
 - MSI error 1603 on a UniGetUI silent uninstall went away on retry, most
   likely elevated.
-- `powershell.exe` reads its inherited stdin. Inside a script fed on stdin it
-  swallows the rest of that script, so give it `</dev/null`. winpy already
-  knew this.
+- WSL interop forwards stdin to every Windows `.exe`, and the program
+  consumes it whether or not it reads it (tested: reg.exe, cmd.exe,
+  where.exe, powershell.exe). In a script fed to bash on stdin, which
+  includes Claude Code's `Bash()`, every later line silently fails to run.
+  Recorded in `~/.claude/must-read.kb/before/running-a-Windows-exe-or-PowerShell-from-WSL.md`.
+- Running PowerShell from WSL needs no `-ExecutionPolicy Bypass`, no
+  `-NoProfile`, and no staging into `%TEMP%`, even elevated. What makes this
+  work is the `wsl.localhost` Intranet-zone entry, now kept in
+  `~/.config/intent.d/wsl-share-in-intranet-zone/windows.reg`. Deleting it
+  makes RemoteSigned refuse WSL scripts. `~/bin/wsl-only/powershell` is the
+  shim.
 
 ## Open
 
@@ -65,8 +73,8 @@ in `windows-dev-tool-cleanup.kb/`.
   Windows SDK AddOn, VS Installer, the orphaned IncrediBuild and Vulkan
   entries, the empty Vulkan folder, and the User PATH entries that point to
   nothing (Python\bin, PyCharm\bin, `C:\tools\neovim\...`, and the duplicate
-  WindowsApps). Write its log to `003-cleanup.log`; the elevated half's
-  transcript lands in `003-cleanup.d/elevated.log`.
+  WindowsApps). Write its log to `003-cleanup.log`. It exports the registry
+  keys it deletes to `003-cleanup.d/backup/` first.
 - [ ] Optional: deduplicate the Machine PATH (`C:\WINDOWS\*` appears three
   times). Needs admin and affects every process, which is why the script
   leaves it out.

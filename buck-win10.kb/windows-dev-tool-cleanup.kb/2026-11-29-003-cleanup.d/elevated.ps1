@@ -1,5 +1,6 @@
+#!/usr/bin/env powershell
+#Requires -RunAsAdministrator
 $ErrorActionPreference = 'Stop'
-Start-Transcript -Path "$PSScriptRoot\elevated.log" | Out-Null
 $failed = @()
 function Step([string]$name, [scriptblock]$body) {
   Write-Host "== $name"
@@ -37,5 +38,4 @@ Step 'IncrediBuild orphaned uninstall entry' {
 }
 
 if ($failed) { "FAILED: $($failed -join '; ')" }
-Stop-Transcript | Out-Null
 exit $failed.Count
