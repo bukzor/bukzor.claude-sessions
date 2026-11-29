@@ -138,6 +138,31 @@ glibc tool chose the package variant.
   `uv python install --default 3.15`, using a uv recent enough to know
   3.15, or `python` there falls through to whatever else is on its PATH.
 
+## Node: volta can't work here (signed: this session, 2026-11-29)
+
+- What's intended: `docs/dev/adr/2026-02-13-000-global-npm-tooling-management.md`
+  gives volta one job, managing the node version, and `pnpm add -g` installs
+  everything global. `setup/volta.sh` runs `brew install volta` and then
+  `volta install node`. The same ADR also says: "Any other corepack source
+  (brew, nvm, system node) is equally acceptable."
+- On buck-win10, `~/.volta/bin` holds upstream's v2.0.2 linux tarball
+  (2024-12-05). Upstream publishes only a glibc Linux build. `~/.volta` has
+  no `tools/`, which means `volta install node` never succeeded here.
+- Even if volta itself ran (Homebrew's build would), the nodes it installs
+  are nodejs.org's official Linux builds, which are glibc-only. They would
+  fail here the same way basedpyright's node did.
+- Upstream's README now says "Volta is unmaintained", recommends mise, and
+  links issue #2080. Its last release is v2.0.2 (2024-12-05).
+- What actually provides node here: Alpine's `nodejs` 24.14.1 (listed in
+  `/etc/apk/world`), with pnpm 12.8.1 and corepack self-hosted in
+  `~/prefix/pnpm/bin`. The ADR's "system node" clause covers this.
+- [!DRAFT] Recommendation: on buck-win10, delete `~/.volta` and let apk's
+  `nodejs` be node. Leave the `$VOLTA_HOME/bin` PATH entry in dotfiles,
+  because other hosts share it and a missing directory does no harm.
+  Replacing volta on every host needs an ADR that supersedes its role. My
+  preference is to drop the version manager altogether and take node from
+  each host's package manager, since pnpm already controls the global tools.
+
 ## Considered, not planned
 
 - Trimming the workspace in `~/pyproject.toml` so `uv sync` works without the
