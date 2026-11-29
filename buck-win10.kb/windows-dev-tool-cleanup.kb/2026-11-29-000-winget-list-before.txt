@@ -1,0 +1,287 @@
+Name                                                           Id                                                                                    Version            Available         Source
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5D Chess With Multiverse Time Travel                           ARP\Machine\X64\Steam App 1349230                                                     Unknown                              
+7-Zip 26.06 (x64)                                              7zip.7zip                                                                             26.06                                winget
+Aimlabs                                                        ARP\Machine\X64\Steam App 714010                                                      Unknown                              
+Alien Prop Hunt                                                ARP\Machine\X64\Steam App 1812580                                                     Unknown                              
+Alpine Linux                                                   MSIX\36828agowa338.AlpineWSL_3.17.0.0_x64__my43bytk1c4nr                              3.17.0.0                             
+AMD Chipset Software                                           ARP\Machine\X86\AMD_Chipset_IODrivers                                                 8.02.18.557                          
+AMD Install Manager                                            ARP\Machine\X64\{D9CE306B-C724-4DBD-8E3A-3D5273056BC6}                                26.20.26316.0352                     
+AMD Radeon Software                                            MSIX\AdvancedMicroDevicesInc-RSXCM_22.10.0.0_x64__v2es6h43hjn86                       22.10.0.0                            
+AMD Ryzen Master                                               ARP\Machine\X64\AMD Ryzen Master                                                      2.14.2.3341                          
+AMD Software                                                   ARP\Machine\X64\AMD Catalyst Install Manager                                          26.3.1                               
+Among Us                                                       ARP\Machine\X64\Steam App 945360                                                      Unknown                              
+Android Studio                                                 ARP\Machine\X64\Android Studio                                                        2021.2                               
+Antichamber                                                    ARP\Machine\X64\Steam App 219890                                                      Unknown                              
+Aperture Desk Job                                              ARP\Machine\X64\Steam App 1902490                                                     Unknown                              
+App Installer                                                  Microsoft.AppInstaller                                                                1.29.380.0                           winget
+AV1 Video Extension                                            MSIX\Microsoft.AV1VideoExtension_2.0.35.0_x64__8wekyb3d8bbwe                          2.0.35.0                             
+AVC Encoder Video Extension                                    MSIX\Microsoft.AVCEncoderVideoExtension_1.1.57.0_x64__8wekyb3d8bbwe                   1.1.57.0                             
+Baba Is You                                                    ARP\Machine\X64\Steam App 736260                                                      Unknown                              
+Backpack Hero Demo                                             ARP\Machine\X64\Steam App 2066510                                                     Unknown                              
+Backup and Sync from Google                                    ARP\Machine\X64\{696895F7-52C7-4C9E-998B-C7E0CC907092}                                3.57.4256.0809                       
+Beyond: Two Souls                                              ARP\Machine\X64\Steam App 960990                                                      Unknown                              
+Bitburner                                                      ARP\Machine\X64\Steam App 1812820                                                     Unknown                              
+Bloons TD 6                                                    ARP\Machine\X64\Steam App 960090                                                      Unknown                              
+Buckshot Roulette                                              ARP\Machine\X64\Steam App 2835570                                                     Unknown                              
+Celeste                                                        ARP\Machine\X64\Steam App 504230                                                      Unknown                              
+Chime                                                          ARP\Machine\X64\Steam App 62100                                                       Unknown                              
+Chrome Remote Desktop                                          ARP\User\X64\d89010cd91c01499d999f006ab02218b                                         1.0                                  
+Chrome Remote Desktop Host                                     Google.ChromeRemoteDesktopHost                                                        157.0.8103.41                        winget
+Command Palette                                                MSIX\Microsoft.CommandPalette_0.13.13096.0_x64__8wekyb3d8bbwe                         0.13.13096.0                         
+Containment                                                    ARP\Machine\X64\Steam App 771010                                                      Unknown                              
+Control Ultimate Edition                                       ARP\Machine\X64\Steam App 870780                                                      Unknown                              
+Cookie Clicker                                                 ARP\Machine\X64\Steam App 1454400                                                     Unknown                              
+CPUID HWMonitor 1.63                                           CPUID.HWMonitor                                                                       1.63               1.68              winget
+Cultist Simulator                                              ARP\Machine\X64\Steam App 718670                                                      Unknown                              
+CurseForge                                                     ARP\User\X64\Overwolf_cchhcaiapeikjbdbpfplgmpobbcdkdaphclbmkbj                        0.203.1.5255                         
+Deadlock                                                       ARP\Machine\X64\Steam App 1422450                                                     Unknown                              
+Deadlock Mod Manager                                           Stormix.DeadlockModManager                                                            2.3.0                                winget
+Debian                                                         Debian.Debian                                                                         1.27.0.0                             winget
+Deep Rock Galactic                                             ARP\Machine\X64\Steam App 548430                                                      Unknown                              
+Deep Rock Galactic: Survivor                                   ARP\Machine\X64\Steam App 2321470                                                     Unknown                              
+DirectX                                                        Microsoft.DirectX                                                                     9.29.1974.0                          winget
+DirectX                                                        Microsoft.DirectX                                                                     9.29.1974.0                          winget
+Discord                                                        ARP\User\X64\Discord                                                                  1.0.9270                             
+Don't Starve Together                                          ARP\Machine\X64\Steam App 322330                                                      Unknown                              
+Downfall - A Slay the Spire Fan Expansion                      ARP\Machine\X64\Steam App 1865780                                                     Unknown                              
+Driver Easy 7.1.1                                              ARP\Machine\X64\DriverEasy_is1                                                        7.1.1.3510                           
+DriversCloud.com                                               Cybelsoft.DriversCloud                                                                12.0.21            12.0.30           winget
+Dyson Sphere Program                                           ARP\Machine\X64\Steam App 1366540                                                     Unknown                              
+EdgeDeflector                                                  ARP\Machine\X86\EdgeDeflector                                                         Unknown                              
+ELDEN RING                                                     ARP\Machine\X64\Steam App 1245620                                                     Unknown                              
+Fire Toolbox V20.0 version                                     ARP\User\X64\{234CC362-8839-43DA-BA3D-A04DD2DA3F7A}_is1                                                                    
+FPS Chess                                                      ARP\Machine\X64\Steam App 2021910                                                     Unknown                              
+Gamble With Your Friends                                       ARP\Machine\X64\Steam App 3892270                                                     Unknown                              
+Gaming Services                                                MSIX\Microsoft.GamingServices_39.118.30001.0_x64__8wekyb3d8bbwe                       39.118.30001.0                       
+Get Help                                                       MSIX\Microsoft.GetHelp_10.2409.42652.0_x64__8wekyb3d8bbwe                             10.2409.42652.0                      
+Gmail                                                          ARP\User\X64\f9a329c8d10e7b32a272e581a53acfb0                                         1.0                                  
+GMap (Map Using Google Maps)                                   MSIX\17034Win10Software.GMapMapUsingGoogleMaps_1.0.1.0_x64__agdpcmkd65krw             1.0.1.0                              
+Google Chat                                                    ARP\User\X64\073ce0d4f9539d229ecaf3c4ace47dea                                         1.0                                  
+Google Chrome                                                  Google.Chrome.EXE                                                                     158.0.8127.89                        winget
+Google Chrome Beta                                             Google.Chrome.Beta.EXE                                                                159.0.8154.33                        winget
+Google Chrome Dev                                              Google.Chrome.Dev.EXE                                                                 160.0.8171.0                         winget
+Google Drive                                                   Google.GoogleDrive                                                                    134.0.1.0                            winget
+Google Password Manager                                        ARP\User\X64\a5046f662b980224273adcfd67ce70e1                                         1.0                                  
+Grounded                                                       ARP\Machine\X64\Steam App 962130                                                      Unknown                              
+Hades                                                          ARP\Machine\X64\Steam App 1145360                                                     Unknown                              
+Hardspace: Shipbreaker                                         ARP\Machine\X64\Steam App 1161580                                                     Unknown                              
+HEIF Image Extension                                           MSIX\Microsoft.HEIFImageExtension_1.2.65.0_x64__8wekyb3d8bbwe                         1.2.65.0                             
+HEVC Video Extensions from Device Manufacturer                 MSIX\Microsoft.HEVCVideoExtension_2.5.48.0_x64__8wekyb3d8bbwe                         2.5.48.0                             
+House Flipper                                                  ARP\Machine\X64\Steam App 613100                                                      Unknown                              
+Increlution                                                    ARP\Machine\X64\Steam App 1593350                                                     Unknown                              
+Incremental Adventures                                         ARP\Machine\X64\Steam App 1371630                                                     Unknown                              
+Intel(R) Network Connections 25.2.0.0                          ARP\Machine\X64\PROSetDX                                                              25.2.0.0                             
+Intel(R) Wireless Bluetooth(R)                                 ARP\Machine\X86\{00002070-0220-1033-84C8-B8D95FA3C8C3}                                22.70.2.1                            
+Into the Breach                                                ARP\Machine\X64\Steam App 590380                                                      Unknown                              
+Java(TM) SE Development Kit 17.0.12 (64-bit)                   Oracle.JDK.17                                                                         17.0.12.0                            winget
+Java(TM) SE Development Kit 18 (64-bit)                        Oracle.JDK.18                                                                         18.0.0.0                             winget
+Java(TM) SE Development Kit 18.0.2.1 (64-bit)                  Oracle.JDK.18                                                                         18.0.2.1                             winget
+Keep Talking and Nobody Explodes                               ARP\Machine\X64\Steam App 341800                                                      Unknown                              
+Loop Hero                                                      ARP\Machine\X64\Steam App 1282730                                                     Unknown                              
+Manifold Garden                                                ARP\Machine\X64\Steam App 473950                                                      Unknown                              
+Marvel's Midnight Suns                                         ARP\Machine\X64\Steam App 368260                                                      Unknown                              
+MECCHA CHAMELEON                                               ARP\Machine\X64\Steam App 4704690                                                     Unknown                              
+Microsoft .Net Native Framework Package 1.3                    MSIX\Microsoft.NET.Native.Framework.1.3_1.3.24211.0_x64__8wekyb3d8bbwe                1.3.24211.0                          
+Microsoft .Net Native Framework Package 1.3                    MSIX\Microsoft.NET.Native.Framework.1.3_1.3.24211.0_x86__8wekyb3d8bbwe                1.3.24211.0                          
+Microsoft .Net Native Framework Package 1.7                    MSIX\Microsoft.NET.Native.Framework.1.7_1.7.27413.0_x64__8wekyb3d8bbwe                1.7.27413.0                          
+Microsoft .Net Native Framework Package 1.7                    MSIX\Microsoft.NET.Native.Framework.1.7_1.7.27413.0_x86__8wekyb3d8bbwe                1.7.27413.0                          
+Microsoft .Net Native Framework Package 2.2                    MSIX\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x64__8wekyb3d8bbwe                2.2.29512.0                          
+Microsoft .Net Native Framework Package 2.2                    MSIX\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x86__8wekyb3d8bbwe                2.2.29512.0                          
+Microsoft .Net Native Runtime Package 1.4                      MSIX\Microsoft.NET.Native.Runtime.1.4_1.4.24201.0_x64__8wekyb3d8bbwe                  1.4.24201.0                          
+Microsoft .Net Native Runtime Package 1.4                      MSIX\Microsoft.NET.Native.Runtime.1.4_1.4.24201.0_x86__8wekyb3d8bbwe                  1.4.24201.0                          
+Microsoft .Net Native Runtime Package 1.7                      MSIX\Microsoft.NET.Native.Runtime.1.7_1.7.27422.0_x64__8wekyb3d8bbwe                  1.7.27422.0                          
+Microsoft .Net Native Runtime Package 1.7                      MSIX\Microsoft.NET.Native.Runtime.1.7_1.7.27422.0_x86__8wekyb3d8bbwe                  1.7.27422.0                          
+Microsoft .Net Native Runtime Package 2.2                      Microsoft.DotNet.Native.Runtime                                                       2.2.28604.0                          winget
+Microsoft .Net Native Runtime Package 2.2                      Microsoft.DotNet.Native.Runtime                                                       2.2.28604.0                          winget
+Microsoft .NET SDK 9.0.321 (x64) from Visual Studio            ARP\Machine\X64\{E721FA92-323C-4D00-A821-2124A7451798}                                9.3.2126.52810                       
+Microsoft Edge                                                 Microsoft.Edge                                                                        158.0.4370.45                        winget
+Microsoft Edge                                                 MSIX\Microsoft.MicrosoftEdge.Stable_152.0.4191.53_neutral__8wekyb3d8bbwe              152.0.4191.53                        
+Microsoft Edge For Game Bar                                    MSIX\Microsoft.Edge.GameAssist_1.0.4019.0_x64__8wekyb3d8bbwe                          1.0.4019.0                           
+Microsoft Engagement Framework                                 MSIX\Microsoft.Services.Store.Engagement_10.0.23012.0_x64__8wekyb3d8bbwe              10.0.23012.0                         
+Microsoft Engagement Framework                                 MSIX\Microsoft.Services.Store.Engagement_10.0.23012.0_x86__8wekyb3d8bbwe              10.0.23012.0                         
+Microsoft GameInput                                            Microsoft.GameInput                                                                   4.0.306.0          4.1.315           winget
+Microsoft OneDrive                                             Microsoft.OneDrive                                                                    26.212.1029.0006                     winget
+Microsoft People                                               MSIX\Microsoft.People_10.2202.100.0_x64__8wekyb3d8bbwe                                10.2202.100.0                        
+Microsoft Photos                                               MSIX\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe                   2026.11090.22001.0                   
+Microsoft Store                                                MSIX\Microsoft.WindowsStore_22610.1401.10.0_x64__8wekyb3d8bbwe                        22610.1401.10.0                      
+Microsoft System CLR Types for SQL Server 2019                 Microsoft.CLRTypesSQLServer.2019                                                      15.0.2000.5                          winget
+Microsoft Update Health Tools                                  ARP\Machine\X64\{C6FD611E-7EFE-488C-A0E0-974C09EF6473}                                5.72.0.0                             
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148 ARP\Machine\X64\{4B6C7001-C7D6-3710-913E-5BC23FCE91E6}                                9.0.30729.4148                       
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161 Microsoft.VCRedist.2008.x64                                                           9.0.30729.6161                       winget
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161 Microsoft.VCRedist.2008.x86                                                           9.0.30729.6161                       winget
+Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219    Microsoft.VCRedist.2010.x64                                                           10.0.40219                           winget
+Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219    Microsoft.VCRedist.2010.x86                                                           10.0.40219                           winget
+Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030   Microsoft.VCRedist.2012.x64                                                           11.0.61030.0                         winget
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030   Microsoft.VCRedist.2012.x86                                                           11.0.61030.0                         winget
+Microsoft Visual C++ 2012 UWP Desktop Runtime Package          MSIX\Microsoft.VCLibs.110.00.UWPDesktop_11.0.61135.0_x64__8wekyb3d8bbwe               11.0.61135.0                         
+Microsoft Visual C++ 2012 UWP Desktop Runtime Package          MSIX\Microsoft.VCLibs.110.00.UWPDesktop_11.0.61135.0_x86__8wekyb3d8bbwe               11.0.61135.0                         
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664   Microsoft.VCRedist.2013.x64                                                           12.0.40664.0                         winget
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664   Microsoft.VCRedist.2013.x86                                                           12.0.40664.0                         winget
+Microsoft Visual C++ 2013 Runtime Package                      MSIX\Microsoft.VCLibs.120.00.Universal_12.0.30501.0_x64__8wekyb3d8bbwe                12.0.30501.0                         
+Microsoft Visual C++ 2013 Runtime Package                      MSIX\Microsoft.VCLibs.120.00.Universal_12.0.30501.0_x86__8wekyb3d8bbwe                12.0.30501.0                         
+Microsoft Visual C++ 2013 UWP Desktop Runtime Package          MSIX\Microsoft.VCLibs.120.00.UWPDesktop_12.0.40653.0_x64__8wekyb3d8bbwe               12.0.40653.0                         
+Microsoft Visual C++ 2013 UWP Desktop Runtime Package          MSIX\Microsoft.VCLibs.120.00.UWPDesktop_12.0.40653.0_x86__8wekyb3d8bbwe               12.0.40653.0                         
+Microsoft Visual C++ 2015 UWP Desktop Runtime Package          Microsoft.VCLibs.Desktop.14                                                           14.0.33728.0                         winget
+Microsoft Visual C++ 2015 UWP Desktop Runtime Package          Microsoft.VCLibs.Desktop.14                                                           14.0.33728.0                         winget
+Microsoft Visual C++ 2015 UWP Runtime Package                  Microsoft.VCLibs.14                                                                   14.0.33519.0                         winget
+Microsoft Visual C++ 2015 UWP Runtime Package                  Microsoft.VCLibs.14                                                                   14.0.33519.0                         winget
+Microsoft Visual C++ v14 Redistributable (x64) - 14.52.37029   Microsoft.VCRedist.2015+.x64                                                          14.52.37029.0                        winget
+Microsoft Visual C++ v14 Redistributable (x86) - 14.52.37029   Microsoft.VCRedist.2015+.x86                                                          14.52.37029.0                        winget
+Microsoft Visual Studio Code (User)                            Microsoft.VisualStudioCode                                                            1.119.0            1.148.0           winget
+Microsoft Visual Studio Installer                              ARP\Machine\X64\{6F320B93-EE3C-4826-85E0-ADF79F8D4C61}                                4.12.34.54489                        
+Microsoft Windows Application Compatibility Fix Database       ARP\Machine\X64\{22221111-1111-1111-1111-111111111111}.sdb                            Unknown                              
+Microsoft XNA Framework Redistributable 4.0 Refresh            Microsoft.XNARedist                                                                   4.0.30901.0                          winget
+Microsoft.UI.Xaml.2.0                                          MSIX\Microsoft.UI.Xaml.2.0_2.1810.18004.0_x64__8wekyb3d8bbwe                          2.1810.18004.0                       
+Microsoft.UI.Xaml.2.0                                          MSIX\Microsoft.UI.Xaml.2.0_2.1810.18004.0_x86__8wekyb3d8bbwe                          2.1810.18004.0                       
+Microsoft.UI.Xaml.2.1                                          MSIX\Microsoft.UI.Xaml.2.1_2.11906.6001.0_x64__8wekyb3d8bbwe                          2.11906.6001.0                       
+Microsoft.UI.Xaml.2.1                                          MSIX\Microsoft.UI.Xaml.2.1_2.11906.6001.0_x86__8wekyb3d8bbwe                          2.11906.6001.0                       
+Microsoft.UI.Xaml.2.3                                          MSIX\Microsoft.UI.Xaml.2.3_2.32002.13001.0_x64__8wekyb3d8bbwe                         2.32002.13001.0                      
+Microsoft.UI.Xaml.2.3                                          MSIX\Microsoft.UI.Xaml.2.3_2.32002.13001.0_x86__8wekyb3d8bbwe                         2.32002.13001.0                      
+Microsoft.UI.Xaml.2.4                                          MSIX\Microsoft.UI.Xaml.2.4_2.42007.9001.0_x64__8wekyb3d8bbwe                          2.42007.9001.0                       
+Microsoft.UI.Xaml.2.4                                          MSIX\Microsoft.UI.Xaml.2.4_2.42007.9001.0_x86__8wekyb3d8bbwe                          2.42007.9001.0                       
+Microsoft.UI.Xaml.2.5                                          Microsoft.UI.Xaml.2.5                                                                 2.52012.2002.0                       winget
+Microsoft.UI.Xaml.2.5                                          Microsoft.UI.Xaml.2.5                                                                 2.52012.2002.0                       winget
+Microsoft.UI.Xaml.2.6                                          Microsoft.UI.Xaml.2.6                                                                 2.62112.3002.0                       winget
+Microsoft.UI.Xaml.2.6                                          Microsoft.UI.Xaml.2.6                                                                 2.62112.3002.0                       winget
+Microsoft.UI.Xaml.2.7                                          Microsoft.UI.Xaml.2.7                                                                 7.2409.9001.0                        winget
+Microsoft.UI.Xaml.2.7                                          Microsoft.UI.Xaml.2.7                                                                 7.2409.9001.0                        winget
+Microsoft.UI.Xaml.2.8                                          Microsoft.UI.Xaml.2.8                                                                 8.2511.26001.0                       winget
+Microsoft.UI.Xaml.2.8                                          Microsoft.UI.Xaml.2.8                                                                 8.2501.31001.0                       winget
+Minecraft for Windows                                          MSIX\Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe                            1.26.6501.0                          
+Minecraft Launcher                                             MSIX\Microsoft.4297127D64EC6_2.6.2.0_x64__8wekyb3d8bbwe                               2.6.2.0                              
+Mobile devices                                                 MSIX\MicrosoftWindows.CrossDevice_1.26101.77.0_x64__cw5n1h2txyewy                     1.26101.77.0                         
+Monster Train                                                  ARP\Machine\X64\Steam App 1102190                                                     Unknown                              
+MPEG-2 Video Extension                                         MSIX\Microsoft.MPEG2VideoExtension_1.2.32.0_x64__8wekyb3d8bbwe                        1.2.32.0                             
+Muck                                                           ARP\Machine\X64\Steam App 1625450                                                     Unknown                              
+neovim-qt                                                      equalsraf.neovim-qt                                                                   0.2.19                               winget
+Noita                                                          ARP\Machine\X64\Steam App 881100                                                      Unknown                              
+Npcap                                                          ARP\Machine\X86\NpcapInst                                                             1.55                                 
+NVIDIA PhysX (Legacy)                                          Nvidia.PhysXLegacy                                                                    9.13.0604                            winget
+One-armed cook                                                 ARP\Machine\X64\Steam App 1977530                                                     Unknown                              
+One-armed robber                                               ARP\Machine\X64\Steam App 2551020                                                     Unknown                              
+Overwolf                                                       ARP\Machine\X86\Overwolf                                                              0.317.0.19                           
+Oxygen Not Included                                            ARP\Machine\X64\Steam App 457140                                                      Unknown                              
+Paint                                                          MSIX\Microsoft.Paint_11.2609.441.0_x64__8wekyb3d8bbwe                                 11.2609.441.0                        
+Paint 3D                                                       MSIX\Microsoft.MSPaint_1.0.79.0_x64__8wekyb3d8bbwe                                    1.0.79.0                             
+Pandora                                                        ARP\User\X64\dba5124b5b682a383b4a0bc2e735031e                                         1.0                                  
+Papers, Please                                                 ARP\Machine\X64\Steam App 239030                                                      Unknown                              
+Parsec                                                         Parsec.Parsec                                                                         > 150.104.1.0                        winget
+Parsec Virtual Display Driver                                  Parsec.ParsecVDD                                                                      0.45.0.0                             winget
+Parsec Virtual Display Driver                                  Parsec.ParsecVDD                                                                      0.41.0.0                             winget
+Patrick's Parabox Demo                                         ARP\Machine\X64\Steam App 1320610                                                     Unknown                              
+PEAK                                                           ARP\Machine\X64\Steam App 3527290                                                     Unknown                              
+Phoenix Point                                                  ARP\Machine\X64\Steam App 839770                                                      Unknown                              
+Phone Link                                                     MSIX\Microsoft.YourPhone_1.26101.119.0_x64__8wekyb3d8bbwe                             1.26101.119.0                        
+Photos                                                         ARP\User\X64\ODPhotosOneDriveSetup.exe                                                26.212.1029.0006                     
+Photos                                                         MSIX\Microsoft.OneDrive.Photos_26.212.1029.6_neutral__8wekyb3d8bbwe                   26.212.1029.6                        
+Plants vs. Zombies: Game of the Year                           ARP\Machine\X64\Steam App 3590                                                        Unknown                              
+Portal                                                         ARP\Machine\X64\Steam App 400                                                         Unknown                              
+PowerShell                                                     Microsoft.PowerShell                                                                  7.7.0.0                              winget
+PowerToys (Preview) x64                                        Microsoft.PowerToys                                                                   0.102.3101.0                         winget
+PowerToys FileLocksmith Context Menu                           MSIX\Microsoft.PowerToys.FileLocksmithContextMenu_0.102.3101.0_neutral__8wekyb3d8bbwe 0.102.3101.0                         
+PowerToys ImageResizer Context Menu                            MSIX\Microsoft.PowerToys.ImageResizerContextMenu_0.102.3101.0_neutral__8wekyb3d8bbwe  0.102.3101.0                         
+PowerToys PowerRename Context Menu                             MSIX\Microsoft.PowerToys.PowerRenameContextMenu_0.102.3101.0_neutral__8wekyb3d8bbwe   0.102.3101.0                         
+PowerToys.SparseApp                                            MSIX\Microsoft.PowerToys.SparseApp_0.102.3101.0_neutral__8wekyb3d8bbwe                0.102.3101.0                         
+PowerWash Simulator                                            ARP\Machine\X64\Steam App 1290000                                                     Unknown                              
+PyCharm Community Edition 2023.1.2                             ARP\Machine\X86\PyCharm Community Edition 2023.1.2                                    231.9011.38                          
+Python 3.14.4                                                  Python.Python.3.11                                                                    > 3.11.9                             winget
+Python Install Manager                                         Python.PythonInstallManager                                                           26.4.240.0                           winget
+R.E.P.O.                                                       ARP\Machine\X64\Steam App 3241660                                                     Unknown                              
+r2modman 3.2.21                                                ebkr.r2modman                                                                         3.2.21                               winget
+Raw Image Extension                                            MSIX\Microsoft.RawImageExtension_2.5.42.0_x64__8wekyb3d8bbwe                          2.5.42.0                             
+REDlauncher                                                    ARP\User\X64\{7258BA11-600C-430E-A759-27E2C691A335}-REDlauncher_is1                   Unknown                              
+Remote Tools for Visual Studio 2022                            Microsoft.VisualStudio.2022.RemoteTools                                               17.0.37906.3       17.14.45          winget
+Reventure                                                      ARP\Machine\X64\Steam App 900270                                                      Unknown                              
+Risk of Rain 2                                                 ARP\Machine\X64\Steam App 632360                                                      Unknown                              
+Roboquest                                                      ARP\Machine\X64\Steam App 692890                                                      Unknown                              
+Rustup: the Rust toolchain installer                           Rustlang.Rustup                                                                       1.29.3                               winget
+Satisfactory                                                   ARP\Machine\X64\Steam App 526870                                                      Unknown                              
+shapez                                                         ARP\Machine\X64\Steam App 1318690                                                     Unknown                              
+shapez 2 Demo                                                  ARP\Machine\X64\Steam App 2642190                                                     Unknown                              
+Slay the Princess — The Pristine Cut                           ARP\Machine\X64\Steam App 1989270                                                     Unknown                              
+Slay the Spire                                                 ARP\Machine\X64\Steam App 646570                                                      Unknown                              
+Snipping Tool                                                  MSIX\Microsoft.ScreenSketch_11.2609.15.0_x64__8wekyb3d8bbwe                           11.2609.15.0                         
+Source SDK Base 2013 Multiplayer                               ARP\Machine\X64\Steam App 243750                                                      Unknown                              
+Space Haven                                                    ARP\Machine\X64\Steam App 979110                                                      Unknown                              
+Steam                                                          Valve.Steam                                                                           2.10.91.91                           winget
+Store Experience Host                                          MSIX\Microsoft.StorePurchaseApp_22609.1401.1.0_x64__8wekyb3d8bbwe                     22609.1401.1.0                       
+Subnautica                                                     ARP\Machine\X64\Steam App 264710                                                      Unknown                              
+Team Fortress 2                                                ARP\Machine\X64\Steam App 440                                                         Unknown                              
+TeamViewer                                                     TeamViewer.TeamViewer                                                                 15.83.7                              winget
+Teardown                                                       ARP\Machine\X64\Steam App 1167630                                                     Unknown                              
+Terraria                                                       ARP\Machine\X64\Steam App 105600                                                      Unknown                              
+THE FINALS                                                     ARP\Machine\X64\Steam App 2073850                                                     Unknown                              
+The Stanley Parable                                            ARP\Machine\X64\Steam App 221910                                                      Unknown                              
+The Stanley Parable: Ultra Deluxe                              ARP\Machine\X64\Steam App 1703340                                                     Unknown                              
+TIS-100                                                        ARP\Machine\X64\Steam App 370360                                                      Unknown                              
+tModLoader                                                     ARP\Machine\X64\Steam App 1281930                                                     Unknown                              
+tmux-windows                                                   arndawg.tmux-windows                                                                  3.6a-win32.7                         winget
+U.GG 2.2.18                                                    ARP\User\X64\aca90cad-9059-53b1-8dc9-f846273ebdf3                                     2.2.18                               
+Ubuntu on Windows                                              MSIX\CanonicalGroupLimited.UbuntuonWindows_2004.2022.1.0_x64__79rhkp1fndgsc           2004.2022.1.0                        
+Undertale                                                      ARP\Machine\X64\Steam App 391540                                                      Unknown                              
+UniGetUI                                                       Devolutions.UniGetUI                                                                  2026.3.4                             winget
+Unrailed!                                                      ARP\Machine\X64\Steam App 1016920                                                     Unknown                              
+uv                                                             astral-sh.uv                                                                          0.13.10                              winget
+UWPHook                                                        brianlima.uwphook                                                                     2.14.3.00                            winget
+Vampire Survivors                                              ARP\Machine\X64\Steam App 1794680                                                     Unknown                              
+Vim 8.2 (x64)                                                  ARP\Machine\X64\Vim 8.2                                                               8.2.3204                             
+Visual Studio Build Tools 2022 (2)                             Microsoft.VisualStudio.2022.BuildTools                                                17.14.45                             winget
+Visual Studio Code                                             MSIX\Microsoft.VisualStudioCode_1.0.119.0_neutral__8wekyb3d8bbwe                      1.0.119.0                            
+Visual Studio Community 2022                                   Microsoft.VisualStudio.2022.Community                                                 17.14.45                             winget
+VLC                                                            MSIX\VideoLAN.VLC_3.2.1.0_x64__paz6r1rewnh0a                                          3.2.1.0                              
+VP9 Video Extensions                                           MSIX\Microsoft.VP9VideoExtensions_1.2.20.0_x64__8wekyb3d8bbwe                         1.2.20.0                             
+vs_CoreEditorFonts                                             ARP\Machine\X86\{56FB5923-1A95-4D55-BE78-CD42B50E67AD}                                17.6.33605                           
+Vulkan SDK 1.2.198.1                                           KhronosGroup.VulkanSDK                                                                1.2.198.1          1.4.363.0         winget
+Web Media Extensions                                           MSIX\Microsoft.WebMediaExtensions_2.1.51.0_x64__8wekyb3d8bbwe                         2.1.51.0                             
+WebP Image Extension                                           MSIX\Microsoft.WebpImageExtension_1.2.47.0_x64__8wekyb3d8bbwe                         1.2.47.0                             
+WinAppRuntime.Main.1.8                                         MSIX\MicrosoftCorporationII.WinAppRuntime.Main.1.8_8000.994.2142.0_x64__8wekyb3d8bbwe 8000.994.2142.0                      
+WinAppRuntime.Singleton                                        MSIX\MicrosoftCorporationII.WinAppRuntime.Singleton_8002.7.0.0_x64__8wekyb3d8bbwe     8002.7.0.0                           
+WinDbg                                                         Microsoft.WinDbg                                                                      1.2611.4001.0                        winget
+WinDirStat                                                     WinDirStat.WinDirStat.Beta                                                            2.5.8.2026-05-02   2.10.0.2026-11-22 winget
+Windows Application Compatibility Enhancements                 MSIX\Microsoft.ApplicationCompatibilityEnhancements_1.2511.9.0_x64__8wekyb3d8bbwe     1.2511.9.0                           
+Windows Calculator                                             MSIX\Microsoft.WindowsCalculator_11.2607.0.0_x64__8wekyb3d8bbwe                       11.2607.0.0                          
+Windows Camera                                                 MSIX\Microsoft.WindowsCamera_2026.2608.1.0_x64__8wekyb3d8bbwe                         2026.2608.1.0                        
+Windows Notepad                                                MSIX\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe                         11.2609.11.0                         
+Windows Package Manager Source (winget) V2                     MSIX\Microsoft.Winget.Source_2026.1129.1547.11_neutral__8wekyb3d8bbwe                 2026.1129.1547.11                    
+Windows Package Manager Source (winget-font) V2                MSIX\Microsoft.Winget.Fonts.Source_2025.1016.311.49_neutral__8wekyb3d8bbwe            2025.1016.311.49                     
+Windows PC Health Check                                        Microsoft.WindowsPCHealthCheck                                                        4.0.2410.23001                       winget
+Windows PC Health Check                                        Microsoft.WindowsPCHealthCheck                                                        3.2.2110.14001                       winget
+Windows SDK AddOn                                              ARP\Machine\X86\{E18618EC-D9DB-4BCE-B382-85ADA2CBB340}                                10.1.0.0                             
+Windows Security                                               MSIX\Microsoft.SecHealthUI_1000.29680.1000.0_x64__8wekyb3d8bbwe                       1000.29680.1000.0                    
+Windows Software Development Kit - Windows 10.0.22621.5040     ARP\Machine\X86\{b72d4013-dd88-405a-9f9d-e88c278dcefe}                                10.1.22621.5040                      
+Windows Software Development Kit - Windows 10.0.26100.9457     ARP\Machine\X86\{45e335f3-c807-43b8-9ed1-43666cfcf939}                                10.1.26100.9457                      
+Windows Subsystem for Linux                                    Microsoft.WSL                                                                         3.0.5.0                              winget
+Windows Subsystem for Linux Update                             ARP\Machine\X64\{F8474A47-8B5D-4466-ACE3-78EAB3BF21A8}                                5.10.102.1                           
+Windows Subsystem for Linux WSLg Preview                       ARP\Machine\X64\{3CBDE512-7510-4F90-B1C0-7C4EB9DD7C26}                                1.0.27                               
+Windows Terminal                                               Microsoft.WindowsTerminal                                                             1.25.3131.0                          winget
+WindowsAppRuntime.1.1                                          Microsoft.WindowsAppRuntime.1.1                                                       1.1.5                                winget
+WindowsAppRuntime.1.1                                          Microsoft.WindowsAppRuntime.1.1                                                       1.1.5                                winget
+WindowsAppRuntime.1.2                                          Microsoft.WindowsAppRuntime.1.2                                                       1.2.5                                winget
+WindowsAppRuntime.1.2                                          Microsoft.WindowsAppRuntime.1.2                                                       1.2.5                                winget
+WindowsAppRuntime.1.3                                          Microsoft.WindowsAppRuntime.1.3                                                       1.3.3                                winget
+WindowsAppRuntime.1.3                                          Microsoft.WindowsAppRuntime.1.3                                                       1.3.3                                winget
+WindowsAppRuntime.1.4                                          Microsoft.WindowsAppRuntime.1.4                                                       1.4.7                                winget
+WindowsAppRuntime.1.4                                          Microsoft.WindowsAppRuntime.1.4                                                       1.4.7                                winget
+WindowsAppRuntime.1.5                                          Microsoft.WindowsAppRuntime.1.5                                                       1.5.9                                winget
+WindowsAppRuntime.1.5                                          Microsoft.WindowsAppRuntime.1.5                                                       1.5.9                                winget
+WindowsAppRuntime.1.6                                          Microsoft.WindowsAppRuntime.1.6                                                       1.6.9                                winget
+WindowsAppRuntime.1.6                                          Microsoft.WindowsAppRuntime.1.6                                                       1.6.9                                winget
+WindowsAppRuntime.1.7                                          Microsoft.WindowsAppRuntime.1.7                                                       1.7.9                                winget
+WindowsAppRuntime.1.7                                          Microsoft.WindowsAppRuntime.1.7                                                       1.7.9                                winget
+WindowsAppRuntime.1.8                                          Microsoft.WindowsAppRuntime.1.8                                                       1.8.12                               winget
+WindowsAppRuntime.1.8                                          Microsoft.WindowsAppRuntime.1.8                                                       1.8.12                               winget
+WindowsAppRuntime.1.8                                          Microsoft.WindowsAppRuntime.1.8                                                       < 1.8.12                             winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.7.0.0                              winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.7.0.0                              winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.6.5.0                              winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.6.4.0                              winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.5.1.0                              winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.4.0.0                              winget
+WindowsAppRuntime.2                                            Microsoft.WindowsAppRuntime.2                                                         2.3.1.0                              winget
+Witch It                                                       ARP\Machine\X64\Steam App 559650                                                      Unknown                              
+Xbox Game Speech Window                                        MSIX\Microsoft.XboxSpeechToTextOverlay_1.21.13002.0_x64__8wekyb3d8bbwe                1.21.13002.0                         
+Xbox Identity Provider                                         MSIX\Microsoft.XboxIdentityProvider_12.130.16001.0_x64__8wekyb3d8bbwe                 12.130.16001.0                       
+Xbox Service                                                   ARP\Machine\X64\{41D9BD44-575B-40EC-A6BD-8367F49EFD75}                                4.0.305.0                            
+Xbox TCUI                                                      MSIX\Microsoft.Xbox.TCUI_1.24.10001.0_x64__8wekyb3d8bbwe                              1.24.10001.0                         
+Xoreax IncrediBuild 9.5.0 (build 3385)                         ARP\Machine\X86\XoreaxIncrediBuild                                                    Unknown                              

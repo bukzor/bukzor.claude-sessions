@@ -1,0 +1,2 @@
+# These logs are the record; the global *.log ignore would drop them.
+!*.log

@@ -1,0 +1,153 @@
++ high
++ : $'rustup: only a Windows MSVC toolchain plus cargo-binstall and cargo-update,\n     which nothing uses; WSL has its own. `self uninstall` also deletes\n     %USERPROFILE%\\.cargo and \\.rustup (~2.6 GB), removes .cargo\\bin from the\n     Windows PATH, and drops the installed-apps entry, so winget is not needed.'
++ cd /mnt/c
++ rustup.exe self uninstall -y
+info: removing toolchains
+info: uninstalling toolchain stable-x86_64-pc-windows-msvc
+info: toolchain stable-x86_64-pc-windows-msvc uninstalled
+info: removing rustup home
+info: removing cargo home
+info: removing rustup binaries
+info: rustup is uninstalled
++ : 'neovim-qt: a GUI front-end only; its nvim.exe went with Neovim 0.12.3.'
++ uninstall equalsraf.neovim-qt
++ cd /mnt/c
++ winget.exe uninstall --exact --id equalsraf.neovim-qt --accept-source-agreements
+Found neovim-qt [equalsraf.neovim-qt]
+Starting package uninstall...
+Successfully uninstalled
++ : 'Vulkan SDK 1.2.198.1 (2021): the AMD driver supplies the Vulkan runtime.'
++ uninstall KhronosGroup.VulkanSDK
++ cd /mnt/c
++ winget.exe uninstall --exact --id KhronosGroup.VulkanSDK --accept-source-agreements
+Found Vulkan SDK 1.2.198.1 [KhronosGroup.VulkanSDK]
+Starting package uninstall...
+Successfully uninstalled
++ : $'Python Install Manager and the pythoncore-3.14 it installed: a second\n     Windows Python. winpy uses the one uv manages. Remove the runtime first,\n     using the manager, then the manager itself. --purge removes only what the\n     manager owns: `py list` reports uv\'s Astral\\CPython3.14.4 as "cannot\n     be uninstalled".'
++ cd /mnt/c
++ py.exe uninstall --purge --yes
+Purging Python 3.14.4 from C:\Users\worki\AppData\Local\Python\pythoncore-3.14-64
+Purging saved downloads from C:\Users\worki\AppData\Local\Python\_cache
+Purging global commands from C:\Users\worki\AppData\Local\Python\bin
+Purging all shortcuts
++ uninstall Python.PythonInstallManager
++ cd /mnt/c
++ winget.exe uninstall --exact --id Python.PythonInstallManager --accept-source-agreements
+Found Python Install Manager [Python.PythonInstallManager]
+Starting package uninstall...
+Successfully uninstalled
++ medium
++ : $'Two JDK 18 installs (both out of support) and JDK 17. Android Studio and\n     Minecraft each bundle their own Java. Keep 17 if some Windows app wants a\n     system-wide Java.'
++ uninstall Oracle.JDK.18 --version 18.0.0.0
++ cd /mnt/c
++ winget.exe uninstall --exact --id Oracle.JDK.18 --version 18.0.0.0 --accept-source-agreements
+Found Java(TM) SE Development Kit 18 (64-bit) [Oracle.JDK.18]
+Starting package uninstall...
+Successfully uninstalled
++ uninstall Oracle.JDK.18 --version 18.0.2.1
++ cd /mnt/c
++ winget.exe uninstall --exact --id Oracle.JDK.18 --version 18.0.2.1 --accept-source-agreements
+Found Java(TM) SE Development Kit 18.0.2.1 (64-bit) [Oracle.JDK.18]
+Starting package uninstall...
+Successfully uninstalled
++ uninstall Oracle.JDK.17
++ cd /mnt/c
++ winget.exe uninstall --exact --id Oracle.JDK.17 --accept-source-agreements
+Found Java(TM) SE Development Kit 17.0.12 (64-bit) [Oracle.JDK.17]
+Starting package uninstall...
+Successfully uninstalled
++ : 'PyCharm Community 2023.1.2: stale, and its bin directory is on the WSL PATH.'
++ uninstall 'ARP\Machine\X86\PyCharm Community Edition 2023.1.2'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X86\PyCharm Community Edition 2023.1.2' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found PyCharm Community Edition 2023.1.2 [ARP\Machine\X86\PyCharm Community Edition 2023.1.2]
+Starting package uninstall...
+Successfully uninstalled
++ : 'Vim 8.2 (2021) and tmux-windows: you edit and multiplex in WSL.'
++ uninstall 'ARP\Machine\X64\Vim 8.2'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X64\Vim 8.2' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Vim 8.2 (x64) [ARP\Machine\X64\Vim 8.2]
+Starting package uninstall...
+Successfully uninstalled
++ uninstall arndawg.tmux-windows
++ cd /mnt/c
++ winget.exe uninstall --exact --id arndawg.tmux-windows --accept-source-agreements
+Found tmux-windows [arndawg.tmux-windows]
+Starting package uninstall...
+Successfully uninstalled
++ : $'Android Studio 2021.2: stale. This leaves the SDK behind, in\n     %LOCALAPPDATA%\\Android\\Sdk; delete that by hand. Fire Toolbox ships its own adb.'
++ uninstall 'ARP\Machine\X64\Android Studio'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X64\Android Studio' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Android Studio [ARP\Machine\X64\Android Studio]
+Starting package uninstall...
+Successfully uninstalled
++ : $'VS Build Tools 2022: mainly there for rustup\'s MSVC toolchain. Visual\n     Studio Community has its own compilers. Check that VS still builds\n     afterwards.'
++ uninstall Microsoft.VisualStudio.2022.BuildTools
++ cd /mnt/c
++ winget.exe uninstall --exact --id Microsoft.VisualStudio.2022.BuildTools --accept-source-agreements
+Found Visual Studio Build Tools 2022 (2) [Microsoft.VisualStudio.2022.BuildTools]
+Starting package uninstall...
+Successfully uninstalled
++ : 'IncrediBuild 9.5: a distributed-build add-on from the VS installer.'
++ uninstall 'ARP\Machine\X86\XoreaxIncrediBuild'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X86\XoreaxIncrediBuild' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Xoreax IncrediBuild 9.5.0 (build 3385) [ARP\Machine\X86\XoreaxIncrediBuild]
+Starting package uninstall...
+An unexpected error occurred while executing the command: 
+0x800401f5 : Application not found
++ failed+=("$*")
++ : $'Npcap 1.55: a packet-capture driver. Nothing installed uses it (Wireshark\n     and nmap are both absent).'
++ uninstall 'ARP\Machine\X86\NpcapInst'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X86\NpcapInst' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+Found Npcap [ARP\Machine\X86\NpcapInst]
+Starting package uninstall...
+Successfully uninstalled
++ low
++ : $'Windows-native C++ and .NET development. Keep these while the Deadlock\n     DLL work might need building or debugging native code on Windows.\n     Uncomment a line to remove it.'
++ uninstall Microsoft.VisualStudio.2022.RemoteTools
++ cd /mnt/c
++ winget.exe uninstall --exact --id Microsoft.VisualStudio.2022.RemoteTools --accept-source-agreements
+Found Remote Tools for Visual Studio 2022 [Microsoft.VisualStudio.2022.RemoteTools]
+Starting package uninstall...
+Successfully uninstalled
++ uninstall Microsoft.VisualStudio.2022.Community
++ cd /mnt/c
++ winget.exe uninstall --exact --id Microsoft.VisualStudio.2022.Community --accept-source-agreements
+No installed package found matching input criteria.
++ failed+=("$*")
++ uninstall 'ARP\Machine\X64\{E721FA92-323C-4D00-A821-2124A7451798}'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X64\{E721FA92-323C-4D00-A821-2124A7451798}' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+No installed package found matching input criteria.
++ failed+=("$*")
++ uninstall 'ARP\Machine\X86\{b72d4013-dd88-405a-9f9d-e88c278dcefe}'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X86\{b72d4013-dd88-405a-9f9d-e88c278dcefe}' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+No installed package found matching input criteria.
++ failed+=("$*")
++ uninstall 'ARP\Machine\X86\{45e335f3-c807-43b8-9ed1-43666cfcf939}'
++ cd /mnt/c
++ winget.exe uninstall --exact --id 'ARP\Machine\X86\{45e335f3-c807-43b8-9ed1-43666cfcf939}' --accept-source-agreements
+Failed when searching source; results will not be included: msstore
+No installed package found matching input criteria.
++ failed+=("$*")
++ : $'Afterwards: remove the dead C:\\tools\\neovim\\nvim-win64\\bin entry from the\n   Windows PATH (System Properties > Environment Variables). No uninstaller\n   owns it.'
++ ((  5 > 0  ))
++ printf 'FAILED: %s\n' 'ARP\Machine\X86\XoreaxIncrediBuild' Microsoft.VisualStudio.2022.Community 'ARP\Machine\X64\{E721FA92-323C-4D00-A821-2124A7451798}' 'ARP\Machine\X86\{b72d4013-dd88-405a-9f9d-e88c278dcefe}' 'ARP\Machine\X86\{45e335f3-c807-43b8-9ed1-43666cfcf939}'
+FAILED: ARP\Machine\X86\XoreaxIncrediBuild
+FAILED: Microsoft.VisualStudio.2022.Community
+FAILED: ARP\Machine\X64\{E721FA92-323C-4D00-A821-2124A7451798}
+FAILED: ARP\Machine\X86\{b72d4013-dd88-405a-9f9d-e88c278dcefe}
+FAILED: ARP\Machine\X86\{45e335f3-c807-43b8-9ed1-43666cfcf939}
++ exit 1
