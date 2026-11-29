@@ -171,9 +171,11 @@ glibc tool chose the package variant.
   `~/bin/python`, with `python3` as a symlink to it, replaced the deleted
   wrappers on 2026-11-29 and does it lazily, in the same spirit as
   `~/bin/brew`. If uv's default link in `~/.local/bin` is missing or
-  dangling, it installs uv's latest CPython (running uv from `/`, so no
-  `.python-version` interferes), runs `brew install uv` first if there is no
-  uv, and then hands off. The latest it finds is whatever the host's uv
+  dangling, it runs `uv python install --default` (after `brew install uv`,
+  if there is no uv) and then hands off. uv picks the version from the usual
+  pins, and with no pin it picks the latest. The first version ran uv from
+  `/`. That worked around the stale `~/.python-version` (3.13) instead of
+  fixing it, and the user ruled it the wrong solution (2026-11-29). The latest it finds is whatever the host's uv
   knows, so an old uv gives an old "latest": 0.10.2 knew only 3.15.0a5. It
   adds about 0.03 ms per call.
 - [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
