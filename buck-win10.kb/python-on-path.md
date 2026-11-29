@@ -175,7 +175,24 @@ glibc tool chose the package variant.
   if there is no uv) and then hands off. uv picks the version from the usual
   pins, and with no pin it picks the latest. The first version ran uv from
   `/`. That worked around the stale `~/.python-version` (3.13) instead of
-  fixing it, and the user ruled it the wrong solution (2026-11-29). The latest it finds is whatever the host's uv
+  fixing it, and the user ruled it the wrong solution (2026-11-29).
+  - The user un-pinned `~` with `git rm .python-version` (2026-11-29). uv
+    rejects `latest` as a pin value ("Ignoring unsupported Python request"),
+    so un-pinning is the only way to get latest. Changing the pin to 3.15
+    had rebuilt `~/.venv` empty, 0.1 s after the edit. A `uv sync` repaired
+    it on 3.15.2.
+  - Superseded the same day, with the user's agreement. A `--default` link
+    reads the directory's pin once, at install time, and is global after
+    that: a first run inside a 3.12-pinned project linked `python` to 3.12
+    for every directory. Now `~/bin/python` resolves on each call with
+    `uv python find --system --managed-python`, so it follows `$PWD`'s pin,
+    else the global pin, else the latest; it ignores venvs. If nothing
+    resolves, it runs `uv python install`. That costs about 11 ms per call.
+    `--managed-python` keeps uv off PATH, so it never runs the wrapper while
+    resolving. The test with a 3.11 pin and downloads disabled failed fast
+    instead of recursing.
+  - `~/.local/bin/python{,3}`, left by `--default`, stay. Mason's basedpyright
+    venv runs through `~/.local/bin/python3`. The latest it finds is whatever the host's uv
   knows, so an old uv gives an old "latest": 0.10.2 knew only 3.15.0a5. It
   adds about 0.03 ms per call.
 - [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
