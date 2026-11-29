@@ -156,12 +156,14 @@ glibc tool chose the package variant.
 - What actually provides node here: Alpine's `nodejs` 24.14.1 (listed in
   `/etc/apk/world`), with pnpm 12.8.1 and corepack self-hosted in
   `~/prefix/pnpm/bin`. The ADR's "system node" clause covers this.
-- [!DRAFT] Recommendation: on buck-win10, delete `~/.volta` and let apk's
-  `nodejs` be node. Leave the `$VOLTA_HOME/bin` PATH entry in dotfiles,
-  because other hosts share it and a missing directory does no harm.
-  Replacing volta on every host needs an ADR that supersedes its role. My
-  preference is to drop the version manager altogether and take node from
-  each host's package manager, since pnpm already controls the global tools.
+- I suggested taking node from each host's own package manager instead. The
+  user rejected that, because those packages lag far behind:
+  > [!@bukzor] 2026-11-29: "these tend to be terribly behind. i don't think
+  > this is feasible, generally. we need somthing 'on the order of' volta
+  > that lets us fetch bleeding edge and/or outdated node runtimes."
+- [ ] Revisiting the ADR is tracked in dotfiles as
+  `~/.claude/todo.kb/2026-11-29-000-Revisit-the-ADR-that-settles-on-volta-for-node.md`.
+  Until then, delete `~/.volta` here only if you want to. It does nothing.
 
 ## Considered, not planned
 
