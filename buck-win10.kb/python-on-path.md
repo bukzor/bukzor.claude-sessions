@@ -165,9 +165,11 @@ glibc tool chose the package variant.
   > [!@bukzor] 2026-11-29: "these tend to be terribly behind. i don't think
   > this is feasible, generally. we need somthing 'on the order of' volta
   > that lets us fetch bleeding edge and/or outdated node runtimes."
-- [ ] Revisiting the ADR is tracked in dotfiles as
+- [x] Revisiting the ADR was tracked in dotfiles as
   `~/.claude/todo.kb/2026-11-29-000-port-node-from-volta-to-mise.md`.
-  Until then, delete `~/.volta` here only if you want to. It does nothing.
+  Resolved 2026-11-29: mise owns node here (node 26.13.1 musl, shims on
+  PATH), apk's `nodejs`/`npm` are removed, and `~/.volta` is moved to
+  `~/trash/volta-2026-11-29`.
 
 ## Open
 
@@ -220,9 +222,9 @@ glibc tool chose the package variant.
 - [ ] Delete `~/.local/bin/python{,3}` once mason's basedpyright venv is
   rebuilt through `~/bin/python`. This is tracked in dotfiles' todo.md.
 - [!DRAFT] Leftovers that only take up space: `~/.local/share/pnpm/.tools/`
-  (the glibc `@pnpm/exe`), and `~/.volta`. The pnpm `claude` and its
-  `global/` package are already a todo.md item ("buck-win10: trash the pnpm
-  `claude`"). Deleting these is the owner's call.
+  (the glibc `@pnpm/exe`). The pnpm `claude` and its `global/` package are
+  already a todo.md item ("buck-win10: trash the pnpm `claude`"). Deleting
+  these is the owner's call. (`~/.volta` went to `~/trash/` 2026-11-29.)
 
 ## Considered, not planned
 
