@@ -36,11 +36,11 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
       lives, "never a review-shaped register minted for the occasion", and
       `unruled.kb` is such a register, kept thin by holding pointers only. The
       two need reconciling in the skill.
-- [ ] Wave 2, launched 2026-12-02 15:50 on the coordinator's warrant, ahead of
-      the owner's review of the spec. Units 003 (kernel session, Lean rungs 2
-      and 4, by postbox), 004 (Python) and 005 (TypeScript), beside the plan.
-      Receive each; then brief the kernel's next unit from the plan's list.
-- [ ] Wave 3 once the bindings replay every trace.
+- [ ] Waves 2 and 3 are built and accepted by the coordinator (2026-12-02): the
+      Lean `Tea` library with its laws and exporter, ten traces that replay in
+      Python and TypeScript, and the canvas on a real page. Every success
+      criterion of the plan passes but the owner's belief. When the owner has
+      answered, close the plan as `Skill(subagent-handoffs)` says.
 
 The kernel session reviewed the spec (unit 002) and its changes are taken up in
 the spec, the plan and the ledger.
