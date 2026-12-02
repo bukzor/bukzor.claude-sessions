@@ -27,13 +27,12 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
 
 ## Status
 
-- [ ] Wave 1: land the prose spec. Briefed and launched 2026-12-02 as
-      `kernel-to-tea-bridge.kb/2026-12-02-001-prose-spec.md`, beside the plan;
-      its Steps say how far it got.
-- [ ] Ask the kernel session to review `/spec/` once it lands, and tell it in
-      the same message that its recommendations stand on their merit and that a
-      brief is a best guess: it was told otherwise on 2026-12-02 and is holding
-      its recommendations for the owner.
+- [ ] Wave 1: `/spec/` is written and on main, with two examples (the canvas, and
+      an asker that exercises replies). It closes on the owner's review, which
+      has been requested and not given.
+- [ ] Receive the kernel session's review of the spec and its rungs: unit
+      `2026-12-02-002-kernel-reviews-spec.md`, posted to its postbox 15:41. Its
+      answer arrives in the coordinator's postbox.
 - [ ] Wave 2: brief the kernel session and the two bindings once `/spec/` is
       accepted.
 
