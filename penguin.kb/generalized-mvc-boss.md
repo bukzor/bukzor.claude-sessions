@@ -3,6 +3,7 @@ cwd: /home/bukzor/repo/github.com/bukzor.sandbox/sandbox-repo.kb/github.com/bukz
 session:
   uuid: # chronological; append your uuid when picking this entry up
     - 8066d08a-6a2a-4e6c-9f21-2031bdec9bb4 # ran from ~/repo/github.com/bukzor/claude-empty
+    - b3052440-3599-456a-82dd-73ae51cd318b
   started: 2026-12-02T14:00:11-06:00
   ended: null
 ---
@@ -24,9 +25,15 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
 
 ## Status
 
-- [ ] Wave 1: brief and land the prose spec. Nothing is briefed yet.
-- [ ] Confirm the kernel session is watching its postbox. The owner was given a
-      prompt to paste into it on 2026-12-02; whether it was pasted is unknown.
+- [ ] Wave 1: land the prose spec. Briefed and launched 2026-12-02 as
+      `kernel-to-tea-bridge.kb/2026-12-02-001-prose-spec.md`, beside the plan;
+      its Steps say how far it got.
+- [ ] Wave 2: brief the kernel session and the two bindings once `/spec/` is
+      accepted.
+
+The kernel session is watching its postbox: an `inotifywait` on
+`docs/dev/mealy-machine-discussion/.claude/postbox/from/generalized-mvc-boss/`
+was live on 2026-12-02.
 
 ## Peers
 
