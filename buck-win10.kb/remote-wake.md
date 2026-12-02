@@ -30,6 +30,21 @@ happens on buck-win10.
   Google auth; its unauthenticated `status` doesn't list devices. The
   Google Home app shows the MAC.
 
+## Requirements
+
+> [!@bukzor] 2026-12-02: harden everything here against unauthorized
+> access.
+
+> [!DRAFT] 2026-12-02: what that means for every item below:
+>
+> - No ports forwarded on the router. Everything is reached through Tailscale only.
+> - sshd is key-only: no password or keyboard-interactive login, in WSL,
+>   Windows OpenSSH, and on the Pi.
+> - Tailscale ACLs restrict ssh and any advertised subnet to the user's
+>   own devices.
+> - Accounts that can power-cycle or route (Tailscale, a smart plug's
+>   cloud app) have 2FA.
+
 ## Plan
 
 > [!DRAFT] 2026-12-02: this covers every case from the WAN except a cold
@@ -61,7 +76,15 @@ happens on buck-win10.
       OpenSSH server, so `ssh` can run `wsl ...` when WSL is down.
       Coexists with WSL's Tailscale under NAT networking. Check first
       whether mirrored networking conflicts.
-- [ ] A wake-on-LAN bastion, only if sleep stays enabled: an always-on LAN
-      device running Tailscale and `wakeonlan` (e.g. a Raspberry Pi
-      Zero 2 W). WOL from fully off also needs Ethernet, BIOS wake
-      enabled, and Windows fast startup off.
+- [ ] Raspberry Pi bastion (e.g. Zero 2 W): an always-on LAN node running
+      Tailscale.
+      - **Subnet router:** advertise `192.168.87.0/24`, which puts every
+        LAN device on the tailnet, including ones that can't run Tailscale
+        (embedded devices).
+      - **WOL sender:** `wakeonlan` for wired PCs. WOL from fully off also
+        needs Ethernet, BIOS wake enabled, and Windows fast startup off.
+      - **Backup router:** buck-win10's Windows-side Tailscale can
+        advertise the same subnet, and Tailscale fails over between the
+        two. WSL can't do this: it sits behind its own NAT, like Crostini.
+      - **Hardening:** ACLs scope the subnet to the user's own devices; the
+        Pi gets unattended security upgrades and key-only ssh.
