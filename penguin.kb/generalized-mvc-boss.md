@@ -27,10 +27,9 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
 
 ## Status
 
-- [ ] For the owner, on return (they left 2026-12-02 15:50, to resume the next
-      day): read `spec/README.md` and `spec/canvas/README.md`, which closes
-      wave 1; veto or amend the eleven items of `owner-modus-operandi.md`; and
-      say whether `help` as a boolean in the canvas's view is enough.
+- [ ] The owner left 2026-12-02 15:50, to resume the next day. What waits for
+      them is `docs/dev/unruled.kb/` in the repo, one file per question: record
+      each answer in its home and delete its file.
 - [ ] Wave 2, launched 2026-12-02 15:50 on the coordinator's warrant, ahead of
       the owner's review of the spec. Units 003 (kernel session, Lean rungs 2
       and 4, by postbox), 004 (Python) and 005 (TypeScript), beside the plan.
