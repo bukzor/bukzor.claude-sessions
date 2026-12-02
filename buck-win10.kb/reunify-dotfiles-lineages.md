@@ -79,8 +79,9 @@ origin holds only `main` and `merged/*`. 009 is done and reviewed, all of
       committing it in either one and pushing. Main hasn't touched
       `bin/claude-usage-rate` since 2026-09 (checked 2026-12-02), so the diff
       applies as is. Main's `.gitignore` already covers `trash/`, so drop
-      that hunk. First check each piece works (`claude-api-spend` needs an
-      Admin API key); if one doesn't, ask the user before dropping it.
+      that hunk. Commit it without validating:
+      > [!@bukzor] 2026-12-02: `claude-api-spend` worked at the time; don't
+      > validate it now.
 - [ ] Then close the plan: record its commit range, `git rm -r` its kb,
       close `todo.kb/2026-06-03-001`, delete both hosts' reunify entries
       (dotfiles `.claude/todo.md`, under the Reunify line).
