@@ -30,6 +30,12 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
 - [ ] The owner left 2026-12-02 15:50, to resume the next day. What waits for
       them is `docs/dev/unruled.kb/` in the repo, one file per question: record
       each answer in its home and delete its file.
+- [ ] The owner said on 2026-12-02 that they mean to take the `unruled.kb`
+      pattern into their own workflow the next day. Bring to that:
+      `Skill(review-open-questions)` says rulings are presented where each item
+      lives, "never a review-shaped register minted for the occasion", and
+      `unruled.kb` is such a register, kept thin by holding pointers only. The
+      two need reconciling in the skill.
 - [ ] Wave 2, launched 2026-12-02 15:50 on the coordinator's warrant, ahead of
       the owner's review of the spec. Units 003 (kernel session, Lean rungs 2
       and 4, by postbox), 004 (Python) and 005 (TypeScript), beside the plan.
