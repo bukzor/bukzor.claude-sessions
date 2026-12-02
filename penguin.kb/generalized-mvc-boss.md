@@ -27,14 +27,18 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
 
 ## Status
 
-- [ ] Wave 1: `/spec/` is written and on main, with two examples (the canvas, and
-      an asker that exercises replies). It closes on the owner's review, which
-      has been requested and not given.
-- [ ] Receive the kernel session's review of the spec and its rungs: unit
-      `2026-12-02-002-kernel-reviews-spec.md`, posted to its postbox 15:41. Its
-      answer arrives in the coordinator's postbox.
-- [ ] Wave 2: brief the kernel session and the two bindings once `/spec/` is
-      accepted.
+- [ ] For the owner, on return (they left 2026-12-02 15:50, to resume the next
+      day): read `spec/README.md` and `spec/canvas/README.md`, which closes
+      wave 1; veto or amend the eleven items of `owner-modus-operandi.md`; and
+      say whether `help` as a boolean in the canvas's view is enough.
+- [ ] Wave 2, launched 2026-12-02 15:50 on the coordinator's warrant, ahead of
+      the owner's review of the spec. Units 003 (kernel session, Lean rungs 2
+      and 4, by postbox), 004 (Python) and 005 (TypeScript), beside the plan.
+      Receive each; then brief the kernel's next unit from the plan's list.
+- [ ] Wave 3 once the bindings replay every trace.
+
+The kernel session reviewed the spec (unit 002) and its changes are taken up in
+the spec, the plan and the ledger.
 
 The kernel session is watching its postbox: an `inotifywait` on
 `docs/dev/mealy-machine-discussion/.claude/postbox/from/generalized-mvc-boss/`
