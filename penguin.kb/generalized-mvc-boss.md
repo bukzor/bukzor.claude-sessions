@@ -17,7 +17,9 @@ from the Lean kernel to a TypeScript program the owner believes solves their
 
 ## To resume
 
-Read, in this order: the repo's `CLAUDE.md` (who writes where), the plan above
+Read, in this order: the repo's `CLAUDE.md` (who writes where),
+`docs/dev/subagent-handoffs.kb/owner-modus-operandi.md` (how the owner directs
+agents, and so how the boss does), the plan above
 (route, waves, success criteria), and the `!` claims at the top of
 `docs/dev/claims.kb/generalized-mvc.md` (the owner's goals and rulings). Then
 re-arm the postbox watch that `docs/dev/subagent-handoffs.kb/CLAUDE.md` gives,
@@ -28,6 +30,10 @@ on `.claude/postbox/from/mealy-machine-discussion/` at the repo root.
 - [ ] Wave 1: land the prose spec. Briefed and launched 2026-12-02 as
       `kernel-to-tea-bridge.kb/2026-12-02-001-prose-spec.md`, beside the plan;
       its Steps say how far it got.
+- [ ] Ask the kernel session to review `/spec/` once it lands, and tell it in
+      the same message that its recommendations stand on their merit and that a
+      brief is a best guess: it was told otherwise on 2026-12-02 and is holding
+      its recommendations for the owner.
 - [ ] Wave 2: brief the kernel session and the two bindings once `/spec/` is
       accepted.
 
