@@ -60,8 +60,10 @@ origin holds only `main` and `merged/*`. 009 is done and reviewed, all of
       - `.claude/todo.kb/2026-11-24-000-WSL-disk-layout.*` and its
         `todo.md` line: an idle 2026-11-24 session's finished plan. To
         commit at session end.
-      - `.claude/settings.json` `verbose: false`: edited 2026-11-27 14:55,
-        likely the user's `/config`. Needs the user's word.
+      - `.claude/settings.json` `verbose: false`: edited 2026-11-27 14:55.
+        Main already has `true`, so discard the local edit
+        (`git -C ~ checkout HEAD -- .claude/settings.json`).
+        > [!@bukzor] 2026-12-02: `verbose` should be `true`.
       - mitmproxy upstream captures `Bash/upstream.d/harness-sonnet-2.1.330.md`
         and `Monitor/upstream.d/v2.1.330.md` (2026-11-23), not yet
         reviewed for folding into the stubs (cf. penguin's `829b906`).
@@ -70,7 +72,15 @@ origin holds only `main` and `merged/*`. 009 is done and reviewed, all of
 - [ ] Orphan WIP found 2026-11-27 in the general clone (uncommitted, dated
       2026-09-20/21, never on any branch): new `bin/claude-api-spend` (Admin
       API cost report) and `claude-usage-rate`'s `CLAUDE_CODE_OAUTH_TOKEN`
-      fallback, plus `trash/` in `.gitignore`. Port to `~`, or drop?
+      fallback, plus `trash/` in `.gitignore`.
+      > [!@bukzor] 2026-12-02: preserve any working code.
+
+      The clone and `~` are the same repo, so preserving it just means
+      committing it in either one and pushing. Main hasn't touched
+      `bin/claude-usage-rate` since 2026-09 (checked 2026-12-02), so the diff
+      applies as is. Main's `.gitignore` already covers `trash/`, so drop
+      that hunk. First check each piece works (`claude-api-spend` needs an
+      Admin API key); if one doesn't, ask the user before dropping it.
 - [ ] Then close the plan: record its commit range, `git rm -r` its kb,
       close `todo.kb/2026-06-03-001`, delete both hosts' reunify entries
       (dotfiles `.claude/todo.md`, under the Reunify line).
