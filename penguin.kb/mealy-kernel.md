@@ -3,6 +3,7 @@ cwd: /home/bukzor/repo/github.com/bukzor.sandbox/sandbox-repo.kb/github.com/bukz
 session:
   uuid: # chronological; append your uuid when picking this entry up
     - 4de1e1c6-c018-424e-a67a-8d5dcd39869b # started in the old path, docs/dev/mealy-machine-discussion
+    - 04ffe457-fee6-4fe8-a4d0-47bf952af393 # a fork of the first at 2026-12-02; holds the 2026-12-04 rulings and made the rename
   started: 2026-12-02T12:18:40-06:00
   ended: null
 ---
@@ -27,7 +28,7 @@ Idle, 2026-12-04. Every plan in the cwd is closed and every unit the coordinator
 gave is done; `lake build` and `lake test` pass. It starts no work of its
 own choosing.
 
-- [ ] Two processes run this one session uuid; the owner stops one or names them apart
+- [ ] Both uuids above are live and both are titled `mealy-kernel`; the owner stops one or names them apart. Only `04ffe457` watches the postbox.
 - [ ] Remove the symlink `docs/dev/mealy-machine-discussion` once the coordinator says no session uses the old path
 - [ ] Remove `tea.kb/` once the owner has reviewed it
 - [ ] Kernel backlog, waiting for a brief: `CLAUDE.md` in the cwd, "Next steps"
