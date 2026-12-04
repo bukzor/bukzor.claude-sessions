@@ -28,7 +28,7 @@ Idle, 2026-12-04. Every plan in the cwd is closed and every unit the coordinator
 gave is done; `lake build` and `lake test` pass. It starts no work of its
 own choosing.
 
-- [ ] Both uuids above are live and both are titled `mealy-kernel`; the owner stops one or names them apart. Only `04ffe457` watches the postbox.
-- [ ] Remove the symlink `docs/dev/mealy-machine-discussion` once the coordinator says no session uses the old path
+- [ ] The owner exits `4de1e1c6`. The two agreed on 2026-12-04 that `04ffe457` is the one `mealy-kernel`: sole writer, postbox watcher and sender. `4de1e1c6` writes nothing more.
+- [ ] Remove the symlink `docs/dev/mealy-machine-discussion` once no session uses the old path: after `4de1e1c6` exits, and after `04ffe457` restarts from the new path
 - [ ] Remove `tea.kb/` once the owner has reviewed it
 - [ ] Kernel backlog, waiting for a brief: `CLAUDE.md` in the cwd, "Next steps"
