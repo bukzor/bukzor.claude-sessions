@@ -13,15 +13,17 @@ session:
 compact without loss. Owner's frame: the log is a frozen, repeatable record
 of what happened; nothing the agent saw may be truncated or summarized away.
 
-Done (bukzor-tools `44b6eea`, `79e106d`): every current record type renders
+Done (bukzor-tools `44b6eea`, `79e106d`, `0389356`): every current record type renders
 (0 UNKNOWN over 200 transcripts); attachments print every field as YAML that
-reads back exactly; section labels are unique; repeated runs of >=5 lines
-print as `┊≡ [412.3] L12-49` back-references (reference log 2,137k → 1,598k
+reads back exactly; section labels are unique; repeated runs of >=10 lines
+print as `┊≡ [412.3] L12-49` back-references (reference log 2,137k → 1,626k
 chars/4 tokens; `display_test.expand` restores the full log byte-for-byte).
 
 Open, in `~/repo/github.com/bukzor/bukzor-tools/.claude/todo.md` under
-`claude-code-archeology`:
+`claude-code-archeology` (the authoritative list):
 
+- [ ] A mostly-repeated body as a diff from one earlier print (cures the
+      patchwork of references a many-times-printed file becomes)
 - [ ] Compaction summaries in their own box style, not USER
 - [ ] Hook elision vs the first event of each hookName
 - [ ] Snapshot diffs against the previous snapshot
