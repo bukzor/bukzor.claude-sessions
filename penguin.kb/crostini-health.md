@@ -3,6 +3,7 @@ cwd: /home/bukzor
 session:
   uuid: # chronological; append your uuid when picking this entry up
     - c62b051a-257a-4370-b23c-b1ec75b1d691
+    - 196b718f-9822-46d8-9293-43ecf07c4417
   started: 2026-08-10T12:53:26-05:00
   ended: null
 ---
@@ -22,7 +23,15 @@ still exposed; `CLAUDE.md` states the organizing rule (present-tense
 machine state at the top level, a past investigation's record inside its
 incident).
 
-## Completed this session
+## Completed
+
+- 2026-12-13: btrfs ran out of unallocated space (metadata 94% full, df
+  still showing 47 GB free); `sudo btrfs balance start -dusage=10 /`
+  freed 4 GiB. monit now alarms on it (`btrfs-unallocated`), recorded in
+  the repo's `remediations.kb/user-monit-health-checks.md` and
+  `environment.kb/resources.md`.
+
+2026-08-10, the first session:
 
 - Diagnosed the login-time `bootstamp: unknown OS` down to lxcfs dying in
   termina at 12:41:50, stranding ten FUSE mounts over `/proc` at
