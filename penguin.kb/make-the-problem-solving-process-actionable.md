@@ -15,52 +15,76 @@ Turn the claim ledger at `problem-solving-process.kb/` into a working
 system for the re-attempt at `measure/`, and keep it working. Two sittings
 carry it on, each defined in `.claude/agents/` and started from `cwd`:
 `claude --agent sitting-psp-design` (the process) and
-`claude --agent sitting-psp-manager` (the problem, with the owner). Each
-definition's "Start" says how to find the state of the work; none is kept
-here.
+`claude --agent sitting-psp-manager` (the problem, with the owner).
+State on 2026-12-15 afternoon (session 25182370 still at work). Re-entry:
+`problem-solving-process.kb/design.md` "Re-entry". The plan and its dated
+section "The cut into deliverables": `process-trust.md`; briefs and their
+"Report" sections: `process-trust.kb/2026-12-15-0NN-*.md`.
 
-This entry lists who sat. The state of the work is derived each time, as
-each definition's "Start" says: `ratchet`, the tripwires, the open claims
-in `problem-solving-process.kb/`, and `git log`.
+Pointers for what is done (one line each; the reports hold the numbers):
+units 010 to 016 and 021 are built and merged (reports in their briefs);
+015 restated the attacks as claims; 017 scored the seeds against the fixed
+suite, 0 of 13 expressible caught by an attack (`process-trust.kb/seeds-2.md`);
+018 and 019 made `deliverables/box.md` and `deliverables/record.md`; 020
+put the cut into the ledger
+(`architecture.kb/the-cut-into-deliverables.md`, five parts: box, record,
+carry, roles, driver). Round 1 is `process-trust.kb/round-1.md`.
 
-A side line this session opened has its own entry:
-`scope-inherited-claude-md-to-its-audience.md`.
+## In flight
 
-## Open
+- [ ] Unit 022, live attackers on seeded copies
+      (`process-trust.kb/2026-12-15-022-live-attackers-on-seeded-copies.md`),
+      and unit 023, the acceptor on a corpus of findings
+      (`...-023-the-acceptor-on-a-corpus.md`). Both were launched this
+      afternoon; at 15:19 neither brief has a report (the "Report" sections
+      are still the empty template). Read them for reports before
+      relaunching anything. Seeds 3 are pre-registered in
+      `process-trust.kb/seeds-3.md`.
 
-State on 2026-12-15, from the disk record (`process-cases.md`, the briefs
-in `process-cases.kb/`, `git log` of `measure2/`). The process is tried by
-cases of its parts (`uv run cases`), not by end-to-end rounds.
+## Next
 
-Done: the harness (unit 000), the box `bin/boxed` (001), the ledger
-catching up (002), and the deletions (`driver-script.kb/` unit 007,
-merged 2026-12-15).
-
-- [ ] Integration unit `process-cases.kb/2026-12-13-003-one-launch-in-the-box.md`
-      is in flight, restarted 2026-12-15 after a stall, with the flag
-      audit added (step 3: what `--dangerously-skip-permissions` loses
-      and whether the box covers it,
-      `architecture.kb/skipping-the-permission-check-in-the-box.md`).
-      A builder works `bin/boxed`, `packages/ratchet/`, `cases/`.
+- [ ] Split `packages/ratchet` into box, record, carry, drive, as a pure
+      move (no behaviour change); waits on unit 022.
+- [ ] A mutation pass per package before it is marked delivered
+      (Skill(mutation-testing)).
+- [ ] The trust argument, one per deliverable, in order; a part is
+      "delivered" when an agent that did not build it attacked it and failed
+      and the owner has tried it; the whole-tree run is last and a smoke
+      test only (`architecture.kb/what-the-trust-argument-does-not-show.md`,
+      open).
+- [ ] Tighten the wording of claims T3 and T4 in
+      `process-trust.claims.md` (two T4 breaks, unit 015's report).
+- [ ] Fix stale text in `.claude/must-read.kb/when/driving-the-questions-tree.md`
+      and `questions/tripwires.yaml`.
 - [ ] Cases for each failure `process-trials.kb/what-the-failures-share.md`
-      predicts, and one or more per requirement with a table of the
-      requirements that have none (`process-cases.md`, units two and three).
-- [ ] The trust argument: written, one row per attempt to break the
-      process (what was attacked, how, what happened), judged by the
-      owner (`architecture.kb/what-shows-the-process-trustworthy.md`).
-      Until the owner accepts it, the real question
-      `q=read-footprint-tells-sides-apart` is not resumed.
+      predicts; a table of requirements with no case (`process-cases.md`).
 - [ ] Bound what the sittings spend (`architecture.kb/spend-counts-every-party.md`);
-      the design sitting stays on Fable by the owner's ruling, and counts
+      the design sitting stays on Fable by the owner's ruling and counts
       `assistant-to-the-fable` as a party.
-- [ ] Task roles and the `Agent` tool: the owner's working stipulation is
-      that sub-agents get none; closes on the "too big" and "compose" role
-      cases with and without it, after the box lands
-      (`architecture.kb/task-roles-and-the-agent-tool.md`).
-- [ ] Push `bukzor-tea` after the builder lands; the design sitting pushes.
+- [ ] Task roles and the `Agent` tool: working stipulation is none for
+      sub-agents (`architecture.kb/task-roles-and-the-agent-tool.md`).
+- [ ] The real question `q=read-footprint-tells-sides-apart` stays paused
+      until the owner accepts the trust argument.
 
-Not to be continued: round 2 (`trials-2-haiku/`, two uncommitted leftover
-paths) and the second set's revisions. The clone
-`trash/copies/delete-007` stays (owner: not worth bothering). Manager
-sessions 459e2660 and 62e47983 are gone. `assistant-to-the-fable`
-(2ece389f, Sonnet) does the design sitting's secondary tasks.
+## Waits on the owner
+
+- [ ] Try `deliverables/box.md` and `deliverables/record.md` (five and ten
+      minutes; no model needed).
+- [ ] Rule on the login file being readable in the box with the network
+      open; held open in
+      `architecture.kb/skipping-the-permission-check-in-the-box.md`.
+
+## Working facts
+
+- Clones for units live under repo-root `trash/copies/` (`unit-010`,
+  `unit-016`, `delete-007`; the last stays, owner: not worth bothering).
+  Never read repo-root `trash/process-trust/` or sibling `measure/`.
+- A stopped background agent cannot be resumed; relaunch from the brief.
+- The owner wants `~/bin/alert 'one line'` run when there is something to
+  show.
+- Peer session `assistant-to-the-fable` (2ece389f, Sonnet) does the design
+  sitting's secondary tasks. Manager sessions 459e2660 and 62e47983 are gone.
+- Untracked leftovers `result.json` and `trials-2-haiku/` paths in
+  `measure2/` are round 2's; not to be continued, not mine to commit.
+- Side line with its own entry: `scope-inherited-claude-md-to-its-audience.md`.
+- Push `bukzor-tea` from the design sitting.
