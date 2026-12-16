@@ -84,6 +84,11 @@ owner freed space; the cause was file count, under bukzor-tea's
 
 - [x] Read the tool's source; say what it offers and how names are made.
       (Above, under "What the store is".)
+- [ ] Tooling first, in bukzor-tools'
+      `packages/git-localhost-store/.claude/todo.md`: the
+      `[localhost-store] worktree` key (owner agreed 2026-12-16), and
+      `git-localhost-store-scan`, which backfills it and is the scan
+      the survey below should be redone with.
 - [ ] Redo the survey fresh (it goes stale as tests run); do not trust
       `candidates.json` as it stands.
 - [ ] Decide with the owner what proves an entry dead. Known holes in
