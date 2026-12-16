@@ -2,6 +2,7 @@
 cwd: /home/bukzor
 session:
   uuid: # chronological; append your uuid when picking this entry up
+    - a579a336-36b2-42df-9914-bcdf96c48cde
   started: 2026-12-16T13:25:59-06:00
   ended: null # set only when no more sessions are expected (~= about to delete this file) -- not "my conversation ended"
 ---
@@ -26,16 +27,37 @@ owner freed space; the cause was file count, under bukzor-tea's
   `~/.local/state/git-localhost-store/repos/NAME`. The entry is the
   repository's only git data, not a copy. Deleting a live entry destroys
   that repository's history. bukzor-tea itself lives there.
-- NAME is the worktree's path with each non-alphanumeric turned to `-`.
-  It cannot be reversed (`~/tmp/x` and `~/tmp-x` collide), and the
-  entry records no worktree path.
-- Entries come from `init.templatedir` in `~/.gitconfig`
-  (`~/.local/share/git-localhost-store/template-repo`), so every
-  `git init` and `git clone` makes one, test scratch included.
-  `git-localhost-store --help` printed nothing; its source is the uv
-  tool `bukzor-tools` (`git_localhost_store.cli`). Read it first: it
-  may already have a prune, and a re-init at a reused path reattaches
-  the old entry (seen by a sub-agent: old commits came back).
+- NAME is `claude_code_slug.path_slug(git rev-parse --show-toplevel)`:
+  the path normalized lexically (symlinks not resolved), each
+  non-alphanumeric turned to `-`. It cannot be reversed (`~/tmp/x` and
+  `~/tmp-x` collide), the entry records no worktree path, and a renamed
+  worktree keeps pointing at its old NAME (the package's own todo).
+- Entries come from the hooks in `init.templatedir`
+  (`~/.local/share/git-localhost-store/template-repo`). `git init`
+  alone fires none; the first add, commit or checkout relocates `.git`,
+  and so does the checkout at the end of `git clone`. Test scratch
+  included.
+- Source (read 2026-12-16, session a579a336):
+  `~/repo/github.com/bukzor/bukzor-tools/packages/git-localhost-store`,
+  installed editable. Two commands only, `git-localhost-store [HOOK]`
+  and `git-localhost-store-install`: **no prune, no listing, no
+  reverse index.** If the store already exists, `relocate.sh` adopts it
+  (fetch the fresh refs in, then swap the symlink), which is how
+  a re-init at a reused path brings old commits back.
+- Two ways a store is used other than a `.git` symlink, neither of
+  which the survey checked (counted 2026-12-16):
+  - **alternates**: 30,044 stores borrow objects from one of 60 others
+    through `objects/info/alternates`. 16 of those 60 lenders are in
+    `candidates.json`, and **52 live stores borrow from them**, so
+    deleting the candidate list as it stands would break 52 live
+    repositories. Lenders are bukzor-tea's `trash/copies-unit-*` and
+    the bukzor-tea store itself (9,917 borrowers).
+  - **linked worktrees**: 960 stores have `worktrees/`, whose
+    worktrees point back with a `.git` *file*, not a symlink.
+- bukzor-tmpwatch moves idle `~/tmp` entries into `lost-and-found/`
+  with their absolute `.git` symlinks intact, so a store stays in use
+  until the purge 30 days later, and is orphaned at that moment. That
+  purge is one place growth could be stopped.
 
 ## The survey (read-only; files in bukzor-tea's repo-root `trash/store-cleanup/`)
 
@@ -60,7 +82,8 @@ owner freed space; the cause was file count, under bukzor-tea's
 
 ## Open
 
-- [ ] Read the tool's source; say what it offers and how names are made.
+- [x] Read the tool's source; say what it offers and how names are made.
+      (Above, under "What the store is".)
 - [ ] Redo the survey fresh (it goes stale as tests run); do not trust
       `candidates.json` as it stands.
 - [ ] Decide with the owner what proves an entry dead. Known holes in
@@ -68,7 +91,9 @@ owner freed space; the cause was file count, under bukzor-tea's
       (`-xdev`); a worktree that was deleted but whose history is
       wanted (a clone with unpushed commits) looks the same as scratch;
       the 39 out-of-scope orphans and the 100 held-back entries need
-      the owner's eye, one by one.
+      the owner's eye, one by one; a store kept alive only by an
+      alternates borrower or a linked worktree (above) was counted
+      dead.
 - [ ] Quarantine before deleting: rename candidates into a sibling of
       `repos/` (atomic, reversible), then check every live repository
       still answers `git status`, then delete. Deletion is the only
