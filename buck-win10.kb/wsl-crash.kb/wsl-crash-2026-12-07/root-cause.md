@@ -26,6 +26,13 @@ to the base rate. It says little about the trigger.
 (findings.kb/lhm-recorder-blind-after-resume.md). Fix it before the next test
 interval, or that interval will yield no sensor data either.
 
-**Next discriminating step:** one knob per interval. Proposed order: the
-BIOS update (it also resets XMP to off by default, so record the settings
-first: todo.kb/read-bios-settings.md), then XMP off.
+**Next discriminating step:** none until a crash is captured with sensor data.
+
+> [!@bukzor] 2026-12-18: "[the BIOS update is] strictly after we get proper
+> diagnostics." Earlier the same day: "I don't plan to modify anything till
+> such time."
+
+[!DRAFT] 2026-12-18, 913f3b81, the reading: no settings change until the
+guarded recorder has logged through a crash. After that, one knob per
+interval: the BIOS update (it also resets XMP to off by default, so record the
+settings first: todo.kb/read-bios-settings.md), then XMP off.
