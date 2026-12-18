@@ -18,3 +18,7 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
 - Incident kb: wsl-crash.kb/wsl-crash-2026-12-07/
 - 2026-12-18: recurrence at 12:12 CST, investigated by session 913f3b81, in the
   same incident kb (timeline.kb/2026-12-18-*).
+- 2026-12-18 dotfiles: monit now runs on buck-win10 too (runit service
+  `~/.config/runit/buck-win10/monit`). Its config is split into per-host
+  `<hostname>.monitrc` files plus check directories named for what makes them
+  apply; `wsl.d/crash-recorder.conf` alarms when the LHM recorder is blind.

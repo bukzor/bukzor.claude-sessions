@@ -9,6 +9,12 @@ and its logger, racing that reset, writes the day's CSV header with zero
 sensors. The file then stays blind for the rest of the day
 (../findings.kb/lhm-recorder-blind-after-resume.md).
 
+> [!DRAFT] 2026-12-18, 913f3b81, vetoable: the parameters are agent choices --
+> 1 s logging (~120 MB/day), 60-day CSV retention, 90 s staleness, 5 min guard
+> period, 30 s post-resume delay, 6 min alarm threshold, System 256 MB /
+> Application 128 MB event logs. The user asked for "any/all actions to ensure
+> useful diagnostics"; the numbers were not ruled on.
+
 **Installed 2026-12-18 by ./crash-recorder-lhm.ps1 (one UAC prompt):**
 
 - Task `LibreHardwareMonitor-guard`, running as SYSTEM with no window. It
