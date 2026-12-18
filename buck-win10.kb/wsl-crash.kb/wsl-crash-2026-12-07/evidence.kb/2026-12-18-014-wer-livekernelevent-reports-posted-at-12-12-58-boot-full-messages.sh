@@ -1,0 +1,4 @@
+#!/bin/sh
+# Method for 2026-12-18-014-wer-livekernelevent-reports-posted-at-12-12-58-boot-full-messages.md -- re-runnable, and fair game to improve in place
+# (unlike the capture, which is append-only).
+'powershell' '-Command' 'Get-WinEvent -FilterHashtable @{LogName="Application"; Id=1001; StartTime=[datetime]"2026-12-18T12:12:00"; EndTime=[datetime]"2026-12-18T12:14:00"} | ForEach-Object { "==== " + $_.TimeCreated; $_.Message }; Get-ChildItem "C:\ProgramData\Microsoft\Windows\WER\ReportArchive","C:\ProgramData\Microsoft\Windows\WER\ReportQueue" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt [datetime]"2026-12-18T08:00:00" } | ForEach-Object { "---- " + $_.FullName + " " + $_.LastWriteTime }; Get-ChildItem C:\Windows\LiveKernelReports -Recurse -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt [datetime]"2026-12-01" } | Select-Object FullName,Length,LastWriteTime | Format-Table -AutoSize | Out-String -Width 220'

@@ -1,0 +1,20 @@
+---
+cwd: /home/bukzor
+session:
+  uuid:
+    - dd641fbf-d06c-4b5f-a11e-7acfccfa9e7f
+    - 913f3b81-09cd-4d38-8165-5ad00272f5ab
+  started: 2026-12-08T02:59:37+00:00
+  ended: null
+---
+# WSL Crash
+
+The user reported a crash around 20:40 CST on 2026-12-07 and asked for its
+cause. WSL had just rebooted (boot 20:59:03 CST). The first turn of this
+session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
+
+## Addenda
+
+- Incident kb: wsl-crash.kb/wsl-crash-2026-12-07/
+- 2026-12-18: recurrence at 12:12 CST, investigated by session 913f3b81, in the
+  same incident kb (timeline.kb/2026-12-18-*).

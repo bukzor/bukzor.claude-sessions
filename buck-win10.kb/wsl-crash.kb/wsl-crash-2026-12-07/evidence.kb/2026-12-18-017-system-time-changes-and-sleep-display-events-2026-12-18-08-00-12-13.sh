@@ -1,0 +1,4 @@
+#!/bin/sh
+# Method for 2026-12-18-017-system-time-changes-and-sleep-display-events-2026-12-18-08-00-12-13.md -- re-runnable, and fair game to improve in place
+# (unlike the capture, which is append-only).
+'powershell' '-Command' 'Get-WinEvent -FilterHashtable @{LogName="System"; StartTime=[datetime]"2026-12-18T08:00:00"; EndTime=[datetime]"2026-12-18T12:12:40"} | Where-Object { ($_.ProviderName -eq "Microsoft-Windows-Kernel-General" -and $_.Id -in 1,24) -or $_.ProviderName -match "Time-Service|Kernel-Power|Power-Troubleshooter" } | Sort-Object TimeCreated | ForEach-Object { "{0:yyyy-MM-dd HH:mm:ss.fff} {1} {2} | {3}" -f $_.TimeCreated,$_.ProviderName,$_.Id,(($_.Message -split "`n")[0..3] -join " / ") }; (Get-Item "$env:LOCALAPPDATA\Microsoft\WinGet\Packages\LibreHardwareMonitor.LibreHardwareMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe\LibreHardwareMonitor.exe").VersionInfo | Format-List FileVersion,ProductVersion | Out-String'
