@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: done
 requires-sudo: true
 ---
 # A continuous 1 s performance-counter log, circular, flushed every 5 s
@@ -28,3 +28,10 @@ Start it at boot, from the same SYSTEM task pattern as lhm-guard. Have the
 guard restart it if it stops, and let the monit check alarm on a stale .blg.
 `GPU Engine(*)` has one instance per process and engine, so check the size
 after a day. Read it after an incident with `relog perf.blg -f csv -b ... -e ...`.
+
+**Installed 2026-12-19** without `-ft`, which is invalid for counter sets (the first
+attempt failed, evidence 017), so BLG flushing is at logman's default. It is
+running as SYSTEM; the boot task `crash-recorder-perf` runs `logman start`
+(../evidence.kb/2026-12-19-018-elevated-retry-perf-counter-log-without-ft.md).
+Not yet done: the guard/monit staleness check on the .blg, the size check after
+a day, and confirming it restarts after a reboot.

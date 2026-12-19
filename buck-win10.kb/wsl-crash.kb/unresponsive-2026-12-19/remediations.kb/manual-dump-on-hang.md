@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: done
 requires-sudo: true
 ---
 # Make a live hang dumpable: kernel dumps plus the Ctrl+ScrollLock bugcheck
@@ -33,3 +33,8 @@ dump without a reboot.
 
 **Cost:** nothing at runtime. A kernel dump is a few GB on C: per use.
 **Revert:** set CrashDumpEnabled back to 3, and delete CrashOnCtrlScroll.
+
+**Installed 2026-12-19 ~13:10** by ./install-diagnostics.ps1 (approved by the user: "plan sounds good").
+Read-back showed CrashDumpEnabled=2 and CrashOnCtrlScroll=1
+(../evidence.kb/2026-12-19-017-elevated-livekernelreports-listing-arm-kernel-dump-crashonctrlscroll-start-perf-counter-log.md).
+Both take effect at the next reboot. Not yet verified after a reboot.
