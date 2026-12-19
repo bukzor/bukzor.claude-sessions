@@ -1,0 +1,4 @@
+#!/bin/sh
+# Method for 2026-12-19-016-crash-dump-readiness-crashcontrol-crashonctrlscroll-pagefile-keyboard-services.md -- re-runnable, and fair game to improve in place
+# (unlike the capture, which is append-only).
+'powershell' '-Command' 'Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\CrashControl | Format-List CrashDumpEnabled,DumpFile,AutoReboot,AlwaysKeepMemoryDump,FilterPages | Out-String; foreach ($s in "kbdhid","i8042prt","hyperkbd") { $p="HKLM:\SYSTEM\CurrentControlSet\Services\$s\Parameters"; "{0}: exists={1} {2}" -f $s,(Test-Path $p),((Get-ItemProperty $p -ErrorAction SilentlyContinue | Select-Object CrashOnCtrlScroll,Dump1Keys,Dump2Key | Out-String).Trim()) }; Get-CimInstance Win32_PageFileUsage | Format-List Name,AllocatedBaseSize | Out-String; (Get-CimInstance Win32_ComputerSystem).AutomaticManagedPagefile; Get-PnpDevice -Class Keyboard -PresentOnly | Format-Table FriendlyName,Service,Status -AutoSize | Out-String -Width 200'

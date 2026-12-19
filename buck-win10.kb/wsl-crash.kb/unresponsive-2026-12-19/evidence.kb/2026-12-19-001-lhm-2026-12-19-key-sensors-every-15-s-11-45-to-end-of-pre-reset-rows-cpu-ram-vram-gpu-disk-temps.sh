@@ -1,0 +1,4 @@
+#!/bin/sh
+# Method for 2026-12-19-001-lhm-2026-12-19-key-sensors-every-15-s-11-45-to-end-of-pre-reset-rows-cpu-ram-vram-gpu-disk-temps.md -- re-runnable, and fair game to improve in place
+# (unlike the capture, which is append-only).
+'bash' '-c' 'cd "/mnt/c/Users/worki/AppData/Local/Microsoft/WinGet/Packages/LibreHardwareMonitor.LibreHardwareMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe"; tr -d "\r" < LibreHardwareMonitorLog-2026-12-19.csv | awk -F, "NR>2 { t=\$1; gsub(/\"/,\"\",t); split(t,a,\" \"); hms=a[2]; if (hms < \"11:45:00\" || hms > \"12:39:30\") next; split(hms,h,\":\"); s=h[1]*3600+h[2]*60+h[3]; if (s-last >= 15 || s<last) { last=s; for(i=1;i<=NF;i++) gsub(/\"/,\"\",\$i); printf \"%s cpu=%5.1f max=%5.1f pkg=%5.1fW tctl=%4.1f ram=%5.2f/%5.2fG(%4.1f%%) vram=%5.2fG gpuload=%5.1f gpuT=%4.1f/%4.1f fps=%s d3dshared=%s nvme=%5.1f%% r=%s w=%s hdd=%5.1f%%\n\", hms,\$47,\$48,\$49,\$82,\$96,\$97,\$98,\$93,\$173,\$164,\$167,\$136,\$140,\$188,\$189,\$190,\$202 } }"'
