@@ -1,0 +1,4 @@
+#!/bin/sh
+# Method for 2026-12-19-020-perf-log-health-read-from-a-copy-relog-summary-and-last-dpc-interrupt-samples.md -- re-runnable, and fair game to improve in place
+# (unlike the capture, which is append-only).
+'timeout' '120' 'powershell' '-Command' 'relog '\''\\wsl.localhost\Alpine\home\bukzor\trash\perfcopy\perf_000001.blg'\'' -q | Select-String -Pattern '\''Begin|End|Samples'\''; Import-Counter '\''\\wsl.localhost\Alpine\home\bukzor\trash\perfcopy\perf_000001.blg'\'' -Counter '\''\\*\Processor(_Total)\% DPC Time'\'','\''\\*\Processor(_Total)\% Interrupt Time'\'' | Select-Object -Last 3 | ForEach-Object { '\''{0:HH:mm:ss} {1}'\'' -f $_.Timestamp, (($_.CounterSamples | ForEach-Object { '\''{0:N2}'\'' -f $_.CookedValue }) -join '\'' '\'') }; (Import-Counter '\''\\wsl.localhost\Alpine\home\bukzor\trash\perfcopy\perf_000001.blg'\'' -ListSet * | ForEach-Object { $_.CounterSetName + '\'' '\'' + $_.PathsWithInstances.Count })'

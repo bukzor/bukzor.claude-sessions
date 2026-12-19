@@ -43,3 +43,9 @@ LHM killed at 12:33:05 was restarted by the periodic trigger at 12:35:02.
 **Retire** once an LHM release containing upstream PR #2586 is installed.
 Revert: `Unregister-ScheduledTask LibreHardwareMonitor-guard`, and delete
 `C:\ProgramData\crash-recorder`.
+
+**2026-12-19:** ./lhm-guard.ps1 gained a perf-recorder section that restarts
+`crash-recorder-perf` and prunes old .blg files
+(../../unresponsive-2026-12-19/remediations.kb/perf-counter-log.md). **The
+installed copy is still the old one** until
+../../unresponsive-2026-12-19/remediations.kb/perf-rotating-bin.ps1 is run.

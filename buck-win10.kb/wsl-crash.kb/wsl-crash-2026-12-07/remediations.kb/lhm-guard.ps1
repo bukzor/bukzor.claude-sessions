@@ -45,3 +45,17 @@ if ($problem) {
 Get-ChildItem $Dir -Filter 'LibreHardwareMonitorLog-*.csv' |
     Where-Object { $_.LastWriteTime -lt $now.AddDays(-$keepDays) } |
     ForEach-Object { Remove-Item $_.FullName; Say "pruned $($_.Name)" }
+
+# Perf-counter recorder (../../unresponsive-2026-12-19/remediations.kb/perf-counter-log.md):
+# restart the collector if it stopped, and keep only the newest 6 hourly files
+# (about 2 GB at ~90 KB/s). Isolated so a failure here never blocks the LHM heal above.
+try {
+    $st = logman query crash-recorder-perf 2>$null | Select-String '^Status:\s+(\S+)' | Select-Object -First 1
+    if ($st -and $st.Matches[0].Groups[1].Value -ne 'Running') {
+        logman start crash-recorder-perf | Out-Null
+        Say 'healed: perf collector was not running'
+    }
+    Get-ChildItem 'C:\ProgramData\crash-recorder' -Filter 'perf*.blg' |
+        Sort-Object LastWriteTime -Descending | Select-Object -Skip 6 |
+        ForEach-Object { Remove-Item $_.FullName; Say "pruned $($_.Name)" }
+} catch { Say "perf section failed: $_" }
