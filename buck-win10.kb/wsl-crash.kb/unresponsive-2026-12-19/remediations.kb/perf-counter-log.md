@@ -1,8 +1,8 @@
 ---
-status: accepted
+status: done
 requires-sudo: true
 ---
-# A continuous 1 s performance-counter log, circular, flushed every 5 s
+# A continuous 1 s performance-counter log, in hourly plain-bin files
 
 > [!DRAFT] 2026-12-19, 1ee462d9, vetoable: the counter set, the 1 s
 > interval, and the 512 MB cap are agent choices.
@@ -47,3 +47,11 @@ the collector if stopped and keeps the newest 6 files (about 2 GB, about 6 h).
 WSL side, done: the health probe `~/.local/share/health/perf-recorder` and the
 monit check `perf-recorder` (wsl.d/crash-recorder.conf) alarm after 2 min of
 no writes.
+
+**2026-12-19 20:50, switched:** ./perf-rotating-bin.ps1 ran
+(evidence.kb/2026-12-19-023-perf-rotating-bin-ps1-run-output-saved-by-tee-at-20-50-the-script-ran-elevated-so-the-output-is-reproduced-from-the-saved-copy.md). The primary create succeeded, so the circular
+fallback wasn't used. The old 512 MB circle was kept as
+C:\ProgramData\crash-recorder\perf-circular-20261219-2050.blg (19:10 to 20:50).
+Gotcha: while the log is open, PowerShell/Explorer show its size and mtime as of
+when it opened. WSL `stat` (and so the perf-recorder probe) sees the real
+growth.
