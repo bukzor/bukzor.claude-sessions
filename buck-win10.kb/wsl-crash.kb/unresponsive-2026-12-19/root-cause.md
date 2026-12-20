@@ -6,8 +6,11 @@ kept running (findings.kb/sampler-stalled-85s.md, findings.kb/os-core-alive.md)?
 
 **Leading:** root-cause.kb/gpu-driver-hang.md. The stale GPU-load reading and
 the starved overlay UI point at the AMD driver. No TDR fired.
-**Viable:** root-cause.kb/other-kernel-contention.md,
-root-cause.kb/shared-hardware-instability.md. **Refuted:**
+**Viable:** root-cause.kb/shared-hardware-instability.md. **Disfavored:**
+root-cause.kb/other-kernel-contention.md and
+root-cause.kb/stalled-low-level-input-hook.md, both by the user's account
+(findings.kb/input-path-stalled-game-kept-rendering.md): the game kept
+rendering, and the secure desktop was responsive. **Refuted:**
 root-cause.kb/resource-exhaustion.md. The sibling incident's MCE reset is not
 this event (findings.kb/no-mce-no-tdr.md).
 

@@ -12,3 +12,16 @@ engine, would evade TDR. Navi 10 is notorious for this class of hang. **Confirm:
 a kernel dump taken during the next stall shows threads blocked in
 dxgkrnl/amdkmdag, or per-engine GPU counters stuck. **Kill:** the dump shows the
 blocked threads waiting elsewhere.
+
+**2026-12-20, the user's account (../findings.kb/input-path-stalled-game-kept-rendering.md)
+fits this candidate and narrows the mechanism.** The GPU kept rendering the game,
+so the GPU engine wasn't hung. What stalled is a CPU-side lock in
+dxgkrnl/amdkmdag. Proposed chain, agent reasoning from Windows internals and
+not verified: the RIT moves the hardware cursor synchronously, through win32k
+into the display driver's set-pointer-position call. If that call waits on the
+contended lock, the RIT blocks, and with it every mouse and keyboard event,
+Num Lock LED included. The game's presents and the sampler's GPU queries
+queue on the same lock and get through intermittently. Leaving the game's
+full-screen presentation for the secure desktop would relieve the contention,
+which matches Ctrl+Alt+Del being responsive. Still unexplained: why quitting
+the game didn't clear it.

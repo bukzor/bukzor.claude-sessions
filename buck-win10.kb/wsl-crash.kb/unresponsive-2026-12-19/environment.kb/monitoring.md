@@ -1,4 +1,4 @@
-# Monitoring in place (as of 2026-12-19 20:55)
+# Monitoring in place (as of 2026-12-20 14:20)
 
 - **Inherited:** LHM at 1 s, lhm-guard every 5 min and on resume, System 256 MB
   and Application 128 MB event logs
@@ -15,6 +15,12 @@
 - **WSL alarms (monit, toast via health/notify):** lhm-recorder (6 min) and
   perf-recorder (2 min). monit had been dead from the 12:39 boot until 17:27
   (../findings.kb/monit-dead-since-boot.md). The fix is in the runit `run` script.
+
+Spot-checked 2026-12-20 14:20 after an S3 sleep (23:50 to 14:12): perf rolled
+hourly (perf_000001..4); on resume lhm-guard healed a poisoned LHM header
+(14:13:32), and today's CSV has had no gap over 2 s through a game launch;
+monit and both probes are OK; no WHEA, TDR or error events overnight. Not yet
+rebooted since 2026-12-19 12:38:59, so the dump chord is still unarmed.
 
 After the next freeze, read: MEMORY.DMP if the chord was used; the perf .blg
 around the stall (`relog perf_NNNNNN.blg -f csv -b ... -e ...`); the LHM CSV

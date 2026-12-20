@@ -38,3 +38,18 @@ dump without a reboot.
 Read-back showed CrashDumpEnabled=2 and CrashOnCtrlScroll=1
 (../evidence.kb/2026-12-19-017-elevated-livekernelreports-listing-arm-kernel-dump-crashonctrlscroll-start-perf-counter-log.md).
 Both take effect at the next reboot. Not yet verified after a reboot.
+
+**2026-12-20, at-the-freeze order, given the user's account:**
+
+> [!DRAFT] 2026-12-20, 1ee462d9, vetoable: the ordering is the agent's.
+
+1. Right Ctrl + Scroll Lock x2 first, even if the Num Lock LED is dead.
+   The chord is caught in kbdhid, below the stalled RIT. The LED, by
+   contrast, needs the RIT. Allow a minute or more: the stall delayed
+   Ctrl+Alt+Del by about 90 s, and the dump itself takes time.
+2. If no blue screen after about 3 min: Win+Ctrl+Shift+B, the graphics-stack
+   reset. It may rescue the session, but it destroys the stuck state, so use
+   it only after the dump has failed. Whether it helps is itself evidence for
+   ../root-cause.kb/gpu-driver-hang.md.
+3. The Task Manager live dump above is impractical. Task Manager took
+   minutes to become usable.
