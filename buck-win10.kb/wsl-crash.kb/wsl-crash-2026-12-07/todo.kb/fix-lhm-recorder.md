@@ -1,5 +1,6 @@
 ---
-status: open
+status: done
+closeout: "2026-12-21: resume path confirmed (lhm-guard healed a poisoned header at 2026-12-20 14:13:32, after the S3 resume, per ../../unresponsive-2026-12-19/environment.kb/monitoring.md), and the recorder logged 1 s rows with no gaps through the 12-21 01:29 crash (../findings.kb/crash-at-low-steady-load.md)."
 ---
 # Make the LHM recorder survive resume from sleep, and alarm when it is blind
 

@@ -15,3 +15,7 @@ crash reproduces under sustained all-core load with stock settings.
 and the Steam log puts every bank-5 event inside a game session
 (../findings.kb/crashes-during-game-sessions.md). The machine was not idle. This
 may still explain the bank-3 events, which happened outside game sessions.
+
+**2026-12-21:** still disfavored. Six hours into a game at 15-47% CPU load
+is not idle, though light load means frequent per-core C-state entry. The
+idle-state reading cannot be separated from the others at 1 s sampling.

@@ -1,5 +1,5 @@
 ---
-status: viable
+status: disfavored
 ---
 # PSU or VRM droop under combined CPU+GPU game load
 
@@ -13,3 +13,9 @@ because boost-off barely changes total draw.
 
 **2026-12-18:** the crash came with boost off and lower core voltage. This does
 not discriminate the candidate, because boost-off barely changes total draw.
+
+**2026-12-21, disfavored:** the first crash with sensor data came at about
+85 W combined CPU+GPU draw (24 W package), with no voltage sag in the 1 s
+rows (../findings.kb/crash-at-low-steady-load.md). A PSU trip at that load
+would need a badly failing unit, and a PSU trip rarely leaves a core
+watchdog MCE. Not killed: 1 s sampling cannot see a millisecond VRM droop.

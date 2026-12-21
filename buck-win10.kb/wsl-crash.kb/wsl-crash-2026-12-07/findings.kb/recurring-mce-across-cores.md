@@ -28,3 +28,10 @@ The System log's oldest event is now 08-09, so the 08-01 event has rotated out
 of the live log; it survives only in the 12-07 capture. Kernel-Power 41 without
 WHEA also appeared on 11-01, 11-18, and 11-24. Those have power-button
 timestamps, so they may be the user's hard resets of hangs.
+
+**2026-12-21:** an 8th event at 01:29. It hit bank 5 on APIC 1, plus bank 22,
+with the same status words
+(../evidence.kb/2026-12-21-005-crash-marker-events-across-retained-system-log.md).
+Bank 22 is now co-logged in 6 of 8 events. Two bank-5 resets in the 13 days
+since 12-08 against the earlier ~1 per 18 days: consistent with a rising
+rate, but not significant (P≈0.16 at the old rate).

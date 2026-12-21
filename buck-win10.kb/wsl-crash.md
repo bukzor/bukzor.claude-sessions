@@ -28,3 +28,8 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
   incident kb, wsl-crash.kb/unresponsive-2026-12-19/. There was no MCE; a
   GPU-driver hang is leading. The kb also holds a diagnostics plan
   (dump-on-hang, perf counters).
+- 2026-12-21: recurrence at 01:29 CST (bank 5 + 22, Abyssal Lapidary), the
+  first with sensor data, filed in the 12-07 incident kb
+  (timeline.kb/2026-12-21-*, findings.kb/crash-at-low-steady-load.md). The
+  diagnostics gate is met; the next step is the user's choice of setting
+  (todo.kb/choose-next-knob.md).

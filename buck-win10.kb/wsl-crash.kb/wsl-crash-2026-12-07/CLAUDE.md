@@ -15,6 +15,11 @@ refuted the boost hypothesis. The LHM sensor recorder had logged nothing
 that day. This kb covers both incidents, because they share findings and
 candidates.
 
+**Recurrence 2026-12-21 01:29 CST:** the same MCE again (bank 5 on APIC 1,
+plus bank 22), again in Abyssal Lapidary. This was the first one recorded with
+sensor data. The load was light and steady, and nothing was out of range
+(findings.kb/crash-at-low-steady-load.md).
+
 Collections, one per information type:
 
 - `timeline.kb/` -- dated events of the incident; `timeline.md` synthesizes

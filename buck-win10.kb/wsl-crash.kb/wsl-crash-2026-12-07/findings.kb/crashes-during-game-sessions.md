@@ -4,6 +4,7 @@ evidence:
   - "Steam C:\\Program Files (x86)\\Steam\\logs\\gameprocess_log.txt: last AppID 1422450 event before each unexpected boot"
   - "user report 2026-12-08: mid-match in Deadlock, instant shutdown"
   - ../evidence.kb/2026-12-18-015-steam-gameprocess-log-tail-deadlock-1422450-session-around-crash.md
+  - ../evidence.kb/2026-12-21-002-steam-gameprocess-log-2026-12-20-21-tail-around-the-reset.md
 ---
 # The bank-5 crashes happen during game sessions (Deadlock, and on 12-18 another game)
 
@@ -21,6 +22,7 @@ For each unexpected boot, this is the last Deadlock process event logged before 
 | 10-31 00:04 | none | started 10-30 18:51:04, no exit |
 | 12-07 20:42 | bank 5 | started 17:31:24, no exit; user confirms mid-match |
 | 12-18 12:12 | bank 5 x2 +22 | not Deadlock: Abyssal Lapidary (UE, 3797790) started 08:25:01, no exit |
+| 12-21 01:30 | bank 5 +22 | Abyssal Lapidary started 12-20 19:30:05, no exit; user confirms playing |
 
 "No exit" means Steam was still tracking the process. Every bank-5 event with
 a plausible window falls inside a game session. Both bank-3 events fall

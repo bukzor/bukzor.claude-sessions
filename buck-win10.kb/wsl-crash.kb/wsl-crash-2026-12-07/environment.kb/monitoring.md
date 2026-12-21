@@ -29,3 +29,12 @@ After the next crash, read: the final rows of the day's LHM CSV
 (was the recorder healthy?);
 `C:\Windows\LiveKernelReports\WHEA\WHEA-*.dmp`; and the crash-history
 capture.
+
+**2026-12-21: verified through a crash.** The LHM CSV had 1 s rows with no
+gaps up to 01:29:26, the last second before the reset. The rows written after
+reboot are separated from it by a run of empty (NUL) lines. lhm-guard was
+pruning perf files hourly. No MEMORY.DMP: an MCE reset writes none, and the
+dump chord is for hangs only. The pre-crash perf-counter file
+`perf_000015.blg` (98 MB, 01:12 to the reset) was copied to
+`~/trash/reset-2026-12-21/` before the 6-file pruning could delete it. It has
+not been read; 1 s counters are unlikely to discriminate an MCE.
