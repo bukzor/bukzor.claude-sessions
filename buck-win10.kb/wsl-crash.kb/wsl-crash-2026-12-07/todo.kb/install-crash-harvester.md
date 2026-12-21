@@ -1,5 +1,5 @@
 ---
-status: open
+status: done
 ---
 # Install the crash harvester's SYSTEM task (one UAC prompt)
 
@@ -24,3 +24,6 @@ Expected after the rerun: WATCHDOG-20261118-1921 and -1933 in 11-18; the
 WHEA reports in 12-07, 12-18 and 12-21; none elsewhere. Only these 5 dumps
 exist in LiveKernelReports. The older crashes' reports are gone, and
 Minidump is empty.
+
+2026-12-21 11:35: done. Version 2 deployed (sha256 84271E94…, same as the
+checkout), and the dumps landed exactly as expected above.
