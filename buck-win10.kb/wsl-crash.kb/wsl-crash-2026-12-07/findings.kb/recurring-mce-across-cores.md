@@ -35,3 +35,7 @@ with the same status words
 Bank 22 is now co-logged in 6 of 8 events. Two bank-5 resets in the 13 days
 since 12-08 against the earlier ~1 per 18 days: consistent with a rising
 rate, but not significant (P≈0.16 at the old rate).
+
+**2026-12-21, later:** superseded by ./fatal-mce-history-since-march.md,
+which counts 17 events since 2026-03-24 from the Kernel-WHEA channel and
+finds no rising rate.
