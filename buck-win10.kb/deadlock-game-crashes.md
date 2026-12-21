@@ -13,4 +13,4 @@ and crash dumps to find out why.
 
 ## Addenda
 
-- Incident kb: deadlock-game-crashes.kb/deadlock-crash-2026-11-18/
+- Incident kb: ~/claude/pc-forensics/incidents.kb/2026-11-18-gpu-hang-after-deadlock-crash/ (moved 2026-12-21)

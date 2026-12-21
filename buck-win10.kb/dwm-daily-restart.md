@@ -10,7 +10,7 @@ session:
 
 Restart dwm.exe about once a day to shed its VRAM leak, but never while VRAM
 is contended (a restart under a full card hung the GPU on 2026-11-18; see
-`deadlock-game-crashes.kb/deadlock-crash-2026-11-18/`). Built and running.
+`~/claude/pc-forensics/incidents.kb/2026-11-18-gpu-hang-after-deadlock-crash/`). Built and running.
 
 ## How it works
 
@@ -51,5 +51,6 @@ is contended (a restart under a full card hung the GPU on 2026-11-18; see
 
 - [ ] After ~2026-11-20T21:15Z, confirm the live service logged its first
   real "restarting" line (only test copies have fired so far).
-- [ ] Suggest to the crash-kb owner: mark `remediations.kb/improvements-ranked.md`
+- [ ] Suggest to the crash-kb owner: mark
+  `~/claude/pc-forensics/incidents.kb/2026-11-18-gpu-hang-after-deadlock-crash/remediations.kb/improvements-ranked.md`
   item 1 ("restart DWM only when no game is running") as done by this service.
