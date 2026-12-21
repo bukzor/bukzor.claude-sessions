@@ -1,4 +1,0 @@
-#!/bin/sh
-# Method for 2026-12-07-002-history-of-crash-marker-events-across-retained-system-log.md -- re-runnable, and fair game to improve in place
-# (unlike the capture, which is append-only).
-'powershell' '-Command' '$o=Get-WinEvent -LogName System -MaxEvents 1 -Oldest; "Oldest System event: " + $o.TimeCreated; Get-WinEvent -FilterHashtable @{LogName="System"; Id=41,6008,1001,18,19,47,1074} -ErrorAction SilentlyContinue | Where-Object { $_.ProviderName -in "Microsoft-Windows-Kernel-Power","EventLog","Microsoft-Windows-WER-SystemErrorReporting","Microsoft-Windows-WHEA-Logger","User32" } | ForEach-Object { $x=[xml]$_.ToXml(); $d=($x.Event.EventData.Data | ForEach-Object { $_.Name + "=" + $_."#text" }) -join " "; "{0:yyyy-MM-dd HH:mm:ss} {1} {2} | {3}" -f $_.TimeCreated,$_.ProviderName,$_.Id,$d }'

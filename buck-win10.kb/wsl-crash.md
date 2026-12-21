@@ -16,7 +16,7 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
 
 ## Addenda
 
-- Incident kb: wsl-crash.kb/wsl-crash-2026-12-07/
+- Incident kb: ~/claude/pc-forensics/incidents.kb/2026-12-07-fatal-mce-resets/ (moved 2026-12-21)
 - 2026-12-18: recurrence at 12:12 CST, investigated by session 913f3b81, in the
   same incident kb (timeline.kb/2026-12-18-*).
 - 2026-12-18 dotfiles: monit now runs on buck-win10 too (runit service
@@ -25,7 +25,7 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
   apply; `wsl.d/crash-recorder.conf` alarms when the LHM recorder is blind.
 - 2026-12-19: a different failure, a ~9 min near-total unresponsiveness with a
   forced power-off at ~12:38 CST, investigated by session 1ee462d9 in its own
-  incident kb, wsl-crash.kb/unresponsive-2026-12-19/. There was no MCE; a
+  incident kb, ~/claude/pc-forensics/incidents.kb/2026-12-19-unresponsive-stall/ (moved 2026-12-21). There was no MCE; a
   GPU-driver hang is leading. The kb also holds a diagnostics plan
   (dump-on-hang, perf counters).
 - 2026-12-21: recurrence at 01:29 CST (bank 5 + 22, Abyssal Lapidary), the
@@ -40,4 +40,4 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
   `C:\Users\worki\AppData\Local\crash-recorder\`; readers `crash-index`,
   `crash-mca-decode`, `crash-exposure`; monit check `crash-harvest`.
   Pending: the SYSTEM task install (one UAC prompt,
-  wsl-crash-2026-12-07/todo.kb/install-crash-harvester.md).
+  ~/claude/pc-forensics/incidents.kb/2026-12-07-fatal-mce-resets/todo.kb/install-crash-harvester.md).

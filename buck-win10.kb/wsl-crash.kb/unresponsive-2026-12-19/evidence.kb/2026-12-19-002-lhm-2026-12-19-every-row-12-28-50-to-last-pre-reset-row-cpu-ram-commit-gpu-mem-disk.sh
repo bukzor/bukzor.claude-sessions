@@ -1,4 +1,0 @@
-#!/bin/sh
-# Method for 2026-12-19-002-lhm-2026-12-19-every-row-12-28-50-to-last-pre-reset-row-cpu-ram-commit-gpu-mem-disk.md -- re-runnable, and fair game to improve in place
-# (unlike the capture, which is append-only).
-'bash' '-c' 'cd "/mnt/c/Users/worki/AppData/Local/Microsoft/WinGet/Packages/LibreHardwareMonitor.LibreHardwareMonitor_Microsoft.Winget.Source_8wekyb3d8bbwe"; tr -d "\r" < LibreHardwareMonitorLog-2026-12-19.csv | awk -F, "NR>2 { t=\$1; gsub(/\"/,\"\",t); split(t,a,\" \"); hms=a[2]; if (hms < \"12:28:50\" || hms > \"12:39:30\") next; for(i=1;i<=NF;i++) gsub(/\"/,\"\",\$i); printf \"%s cpu=%5.1f max=%5.1f pkg=%5.1fW tctl=%4.1f ram=%5.2f/%5.2fG commit=%5.2f/%5.2fG gpuload=%5.1f gpumem=%s/%s d3ddedic=%s fps=%.1f nvme=%5.1f%% r=%.0f w=%.0f\n\", hms,\$47,\$48,\$49,\$82,\$96,\$97,\$93,\$94,\$173,\$158,\$159,\$139,\$136,\$188,\$189,\$190 }"'
