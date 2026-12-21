@@ -33,3 +33,11 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
   (timeline.kb/2026-12-21-*, findings.kb/crash-at-low-steady-load.md). The
   diagnostics gate is met; the next step is the user's choice of setting
   (todo.kb/choose-next-knob.md).
+- 2026-12-21 02:10: data collection built (dotfiles, uncommitted until
+  session end): `~/lib/wsl-only/crash-recorder/` harvests each unexpected
+  reboot and archives the WHEA channel (fatal MCEs back to 2026-03-24),
+  power events, Steam's game log and per-boot settings into
+  `C:\Users\worki\AppData\Local\crash-recorder\`; readers `crash-index`,
+  `crash-mca-decode`, `crash-exposure`; monit check `crash-harvest`.
+  Pending: the SYSTEM task install (one UAC prompt,
+  wsl-crash-2026-12-07/todo.kb/install-crash-harvester.md).
