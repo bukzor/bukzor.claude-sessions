@@ -42,3 +42,7 @@ session failed with ECONNREFUSED until 21:27, so the work began at 22:20.
   `crash-mca-decode`, `crash-exposure`; monit check `crash-harvest`.
   Pending: the SYSTEM task install (one UAC prompt,
   ~/claude/pc-forensics/incidents.kb/2026-12-07-fatal-mce-resets/todo.kb/install-crash-harvester.md).
+- 2026-12-21: re-homed copies, cwd ~/claude/pc-forensics: dd641fbf as
+  181b24b7, 913f3b81 as d39de58c, 1ee462d9 as 68a409fd, and 157b177d as
+  fe0a7948 (a snapshot at 13:57 CST; that session was still running). The
+  crash-recorder code now lives in ~/claude/pc-forensics/packages/.
