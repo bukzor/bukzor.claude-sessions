@@ -38,3 +38,12 @@ dump chord is for hangs only. The pre-crash perf-counter file
 `perf_000015.blg` (98 MB, 01:12 to the reset) was copied to
 `~/trash/reset-2026-12-21/` before the 6-file pruning could delete it. It has
 not been read; 1 s counters are unlikely to discriminate an MCE.
+
+**2026-12-21: crash depository.** `~/lib/wsl-only/crash-recorder/` (README
+there) harvests each unexpected reboot into
+`C:\Users\worki\AppData\Local\crash-recorder\crashes\<boot>\` (events, LHM
+tail, perf files, Steam log, settings), never pruned, and logs the settings at
+every boot in `config-history.jsonl`. All 14 retained unexpected boots since
+2026-09-02 are backfilled. `crash-index` and `crash-mca-decode` read it.
+monit's `crash-harvest` check alarms on a missed boot. The SYSTEM task that
+runs it at boot is not yet installed (todo.kb/install-crash-harvester.md).

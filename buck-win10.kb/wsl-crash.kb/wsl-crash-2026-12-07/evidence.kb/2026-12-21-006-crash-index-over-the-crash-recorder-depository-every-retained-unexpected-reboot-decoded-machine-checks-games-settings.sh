@@ -1,0 +1,4 @@
+#!/bin/sh
+# Method for 2026-12-21-006-crash-index-over-the-crash-recorder-depository-every-retained-unexpected-reboot-decoded-machine-checks-games-settings.md -- re-runnable, and fair game to improve in place
+# (unlike the capture, which is append-only).
+'bash' '-c' $'crash-index | python3 -c "\nimport json, sys\nfor line in sys.stdin:\n    r = json.loads(line)\n    kp = r[\\"kernel_power_41\\"] or {}\n    mca = \\" + \\".join(f\\"bank {m[\\"bank\\"]} {m[\\"block\\"]}@apic{m[\\"apic_id\\"]}: {m[\\"extended_error\\"]}\\" for m in r[\\"mca\\"]) or \\"no machine check\\"\n    games = sorted({g[\\"command\\"].split(chr(92))[-1] for g in r[\\"games\\"] or []})\n    print(r[\\"harvest\\"], \\"| power button:\\", kp.get(\\"PowerButtonTimestamp\\"), \\"|\\", mca, \\"|\\", \\",\\".join(games) or \\"no game\\")\n"'

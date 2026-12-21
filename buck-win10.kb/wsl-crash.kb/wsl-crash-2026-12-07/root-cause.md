@@ -17,13 +17,15 @@ base clock with boost off, and the GPU at 60 W and 70 °C
 **Refuted 2026-12-18:** root-cause.kb/boost-instability-old-agesa.md. A bank-5
 crash happened with boost disabled (findings.kb/bank5-crash-with-boost-off.md).
 
-[!DRAFT] 2026-12-21, agent ranking, vetoable:
-**Leading:** root-cause.kb/memory-or-fabric-xmp.md. Bank 22 is the most
-consistent co-signal, and the fabric runs at XMP speed whatever the core load
-or boost. The low-load crash weakens the other candidates but not this one.
-**Viable:** root-cause.kb/degraded-cpu.md, and old AGESA in general (the BIOS
-update). **Disfavored:** root-cause.kb/power-delivery.md (about 85 W
-combined at the crash) and root-cause.kb/zen2-idle-or-power-instability.md.
+[!DRAFT] 2026-12-21, agent ranking, vetoable (supersedes this morning's
+XMP-leading draft, which misread bank 22): **no leader.** Every machine check
+originates in a core unit: the execution-unit watchdog (bank 5) or, once, the
+decode unit's microcode patch RAM (bank 3). Bank 22 is the I/O hub reporting
+the halt (findings.kb/mca-blocks-decoded.md). **Viable:**
+root-cause.kb/degraded-cpu.md, old AGESA (the BIOS update), and
+root-cause.kb/memory-or-fabric-xmp.md. **Disfavored:**
+root-cause.kb/power-delivery.md (about 85 W combined at the crash) and
+root-cause.kb/zen2-idle-or-power-instability.md.
 
 **Caveat on "game sessions" ([!@bukzor] 2026-12-18):** the machine is
 rarely on except for gaming, so the correlation with game sessions is close
@@ -37,11 +39,9 @@ to the base rate. It says little about the trigger.
 through a crash. 1 s sensors cannot discriminate further; only a change of
 settings can.
 
-[!DRAFT] 2026-12-21, revises 913f3b81's 12-18 order (BIOS first, then XMP
-off), vetoable: **XMP off first**, then the BIOS update. Reason: memory/fabric
-is now leading, and XMP off is one reversible knob that tests it directly. The
-BIOS flash changes AGESA *and* resets XMP, which is two knobs at once unless
-XMP is restored by hand. Record the settings first either way
-(todo.kb/read-bios-settings.md). At about 1 crash per 10-18 days, 6 crash-free
-weeks would support the XMP candidate at about 90-95%. A bank-5 crash with
-XMP off kills it. See todo.kb/choose-next-knob.md.
+[!DRAFT] 2026-12-21, vetoable: **the BIOS update first**, then XMP off, one
+per interval. It is the likeliest single fix for core-unit faults on this
+generation (AGESA from 2020-02), and a patch-RAM parity error points at the
+microcode path the update replaces. Restore XMP by hand after the flash so
+that only the firmware changes. Record the settings first
+(todo.kb/read-bios-settings.md). See todo.kb/choose-next-knob.md.
