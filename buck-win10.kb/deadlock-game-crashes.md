@@ -14,3 +14,4 @@ and crash dumps to find out why.
 ## Addenda
 
 - Incident kb: ~/claude/pc-forensics/incidents.kb/2026-11-18-gpu-hang-after-deadlock-crash/ (moved 2026-12-21)
+- Re-homed copy f6c97b0e-a142-4078-abcb-08e73c5352b9, cwd ~/claude/pc-forensics

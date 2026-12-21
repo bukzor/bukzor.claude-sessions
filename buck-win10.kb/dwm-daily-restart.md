@@ -54,3 +54,7 @@ is contended (a restart under a full card hung the GPU on 2026-11-18; see
 - [ ] Suggest to the crash-kb owner: mark
   `~/claude/pc-forensics/incidents.kb/2026-11-18-gpu-hang-after-deadlock-crash/remediations.kb/improvements-ranked.md`
   item 1 ("restart DWM only when no game is running") as done by this service.
+
+## Addenda
+
+- Re-homed copy 084d5f0f-95b3-4bf3-9af0-07d1ce8d9cb5, cwd ~/claude/pc-forensics
