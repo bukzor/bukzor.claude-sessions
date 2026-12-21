@@ -1,7 +1,7 @@
 ---
 status: confirmed
 evidence:
-  - ~/claude/windows-forensics/dwm-vram-contention.log, line 2026-11-18T19:20:03
+  - ~/claude/pc-forensics/dwm-vram-contention.log, line 2026-11-18T19:20:03
   - scheduled task DWM-VRAM-contention-notice LastRunTime 19:20:00
 ---
 

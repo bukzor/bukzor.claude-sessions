@@ -30,7 +30,7 @@ is contended (a restart under a full card hung the GPU on 2026-11-18; see
 - A `/rl highest` task registered by worki is startable from WSL via
   `schtasks.exe /run` with **no UAC prompt** -- verified (dwm PID changed,
   user saw the black flash). This contradicts nothing but extends
-  `~/claude/windows-forensics/environment.kb/privilege-model.md`, which
+  `~/claude/pc-forensics/environment.kb/privilege-model.md`, which
   says each elevation costs a prompt; that repo's owner may want the fact.
 - Non-elevated `Get-Process dwm` hides `StartTime`; CIM `Win32_Process`
   `CreationDate` is readable.

@@ -1,7 +1,7 @@
 ---
 status: confirmed
 evidence:
-  - ~/claude/windows-forensics/dwm-vram-contention.log (per-day dwm min/max, 2026-10-20..11-18)
+  - ~/claude/pc-forensics/dwm-vram-contention.log (per-day dwm min/max, 2026-10-20..11-18)
   - System 6005 boots 10-27, 11-06, 11-11, 11-18; Dwminit exits 11-18 15:20 and 19:20
 ---
 
